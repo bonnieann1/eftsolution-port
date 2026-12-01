@@ -46,7 +46,7 @@ EFT, often called "tapping," is a somatic technique that combines gentle fingert
 
   
 
-What distinguishes EFT from talk therapy is its directness. Research by Dr. Peta Stapleton and others has demonstrated that tapping on acupressure points while holding a specific emotional issue in conscious awareness can reduce cortisol levels by more than 43% in a single session. A landmark meta-analysis published in the *Journal of Nervous and Mental Disease* found that EFT produced significant reductions in anxiety scores across multiple clinical trials — with effect sizes that compared favourably to cognitive behavioural therapy and, in some measures, to pharmaceutical intervention.
+What distinguishes EFT from talk therapy is its directness. It involves tapping on acupressure points while holding a specific emotional issue in conscious awareness. In a randomized trial of 83 adults (Church, Yount and Brooks, 2012, *Journal of Nervous and Mental Disease*, 200(10):891-896), the group that received EFT showed an average cortisol drop of 24.39% after one in-person hour. A landmark meta-analysis published in the *Journal of Nervous and Mental Disease* found that EFT produced significant reductions in anxiety scores across multiple clinical trials — with effect sizes that compared favourably to cognitive behavioural therapy and, in some measures, to pharmaceutical intervention.
 
   
 

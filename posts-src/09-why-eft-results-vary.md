@@ -16,7 +16,7 @@ This is something the mainstream EFT conversation rarely addresses honestly, bec
 
 ## What EFT Is — And What It Is Not
 
-EFT — Emotional Freedom Techniques — is a somatic practice that combines tapping on acupressure points with focused awareness on a specific emotional charge. The mechanism is real and well-researched: tapping sends a calming signal to the amygdala while charged material is held in conscious awareness, reducing the physiological activation associated with a specific memory, belief, or pattern. Over 100 peer-reviewed studies have examined this mechanism, and the findings — including cortisol reductions of more than 43% in a single session — are not in dispute.
+EFT — Emotional Freedom Techniques — is a somatic practice that combines tapping on acupressure points with focused awareness on a specific emotional charge. The mechanism is real and well-researched: tapping sends a calming signal to the amygdala while charged material is held in conscious awareness, reducing the physiological activation associated with a specific memory, belief, or pattern. Over 100 peer-reviewed studies have examined this mechanism. In a randomized trial of 83 adults (Church, Yount and Brooks, 2012, *Journal of Nervous and Mental Disease*, 200(10):891-896), the group that received EFT showed an average cortisol drop of 24.39% after one in-person hour.
 
   
 

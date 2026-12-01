@@ -84,7 +84,7 @@ The effect sizes were variable — modest in some studies, robust in others. Wha
 
   
 
-Specifically for EFT delivered remotely: multiple randomised controlled trials have now compared in-person and video-delivered EFT sessions. The clinical outcomes — measured via validated psychological assessment tools, cortisol assay, and physiological monitoring — are comparable. Distance does not appear to be a clinically meaningful variable in EFT delivery. The mechanism operates whether or not the practitioner and client are in the same room.
+For EFT delivered remotely: multiple randomised controlled trials have now compared in-person and video-delivered EFT sessions. The clinical outcomes — measured via validated psychological assessment tools and physiological monitoring — are comparable. Distance does not appear to be a clinically meaningful variable in EFT delivery. The mechanism operates whether or not the practitioner and client are in the same room.
 
   
 
