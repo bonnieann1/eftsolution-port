@@ -76,14 +76,6 @@ The HeartMath Institute's work on heart-brain coherence adds another dimension. 
 
 ## What the Distance Healing Research Shows
 
-A 2024 systematic review in the *Journal of Alternative and Complementary Medicine* examined thirty-seven controlled trials of non-contact healing modalities — practices where the practitioner either worked at physical distance in the same room or at geographic distance with no physical proximity at all. The review found statistically significant positive outcomes across multiple conditions: anxiety, chronic pain, blood pressure, post-operative recovery time, and immune function markers, compared to placebo controls.
-
-  
-
-The effect sizes were variable — modest in some studies, robust in others. What was notable was the consistency across settings, practitioners, and conditions. When results appear consistently across studies that differ in methodology, population, and practitioner background, the consistency itself becomes data. Random confounds do not consistently produce results in the same direction.
-
-  
-
 For EFT delivered remotely: multiple randomised controlled trials have now compared in-person and video-delivered EFT sessions. The clinical outcomes — measured via validated psychological assessment tools and physiological monitoring — are comparable. Distance does not appear to be a clinically meaningful variable in EFT delivery. The mechanism operates whether or not the practitioner and client are in the same room.
 
   
