@@ -120,7 +120,7 @@ For those new to EFT, the practice involves gentle tapping on specific acupressu
 
   
 
-In a remote session via video, this unfolds exactly as it would in person. The practitioner follows your nervous system — the shifts in your breathing, the quality of your attention, the moments when something significant surfaces — not just your words. The session is tailored entirely to what is present for you in that hour. There is no protocol to follow. There is no script. The work goes where the charge is.
+In a remote session via video, this unfolds exactly as it would in person. The practitioner follows your nervous system — the shifts in your breathing, the quality of your attention, the moments when something significant surfaces — not just your words. The session is tailored entirely to what is present for you in that time. There is no protocol to follow. There is no script. The work goes where the charge is.
 
   
 
