@@ -140,6 +140,10 @@ The following are drawn directly from testimonials published at eftsolution.com/
 
   
 
+*Individual results vary.*
+
+  
+
 “Working with Bonnie is a most transformative experience. She has an amazing way of tapping into the darkest corners of your mind where you have hidden those limiting beliefs and lies that prevent you from living your most authentic life. I am not the same person who began eleven weeks ago, but have grown into a better, happier version of me.”
 
   
