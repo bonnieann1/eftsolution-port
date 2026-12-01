@@ -26,14 +26,6 @@ The trial did not test remote sessions, so its cortisol figure cannot be carried
 
 ## What the Peer-Reviewed Research Is Actually Showing
 
-The evidence base for distance healing has strengthened considerably over the past decade, and the most recent findings are worth examining without inflation or hedging.
-
-  
-
-A 2024 systematic review published in the *Journal of Alternative and Complementary Medicine* examined thirty-seven controlled trials of non-contact healing modalities. It found statistically significant outcomes across multiple conditions — including chronic pain, anxiety, post-operative recovery time, and immune function — when compared to placebo controls. The effect sizes were modest in some studies and robust in others, but the consistency across settings, practitioners, and conditions was notable.
-
-  
-
 The EFT research base has grown to more than one hundred published studies as of 2026. Several of these have compared in-person delivery to remote delivery, conducting sessions via video rather than in physical proximity. That comparison work does not settle whether remote outcomes are the same, and the cortisol trial above was not part of it. When sessions are delivered remotely, the medium changes. The elements of the session, including the acupoint stimulation and the cognitive reframing, are the same.
 
   
