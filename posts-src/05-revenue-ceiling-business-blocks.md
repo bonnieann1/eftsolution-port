@@ -50,7 +50,7 @@ EFT — Emotional Freedom Techniques — works through a mechanism that is both 
 
   
 
-Research published in peer-reviewed journals has demonstrated cortisol reductions of more than 43% in a single EFT session. Multiple studies have documented measurable changes in brainwave patterns, heart rate variability, and autonomic nervous system function. In a business context, these are not abstract findings. They represent the specific physiological state from which different decisions become available — the state in which a pricing conversation that was previously fraught with anxiety becomes simply a conversation.
+In a randomized trial of 83 adults (Church, Yount and Brooks, 2012, *Journal of Nervous and Mental Disease*, 200(10):891-896), the group that received EFT showed an average cortisol drop of 24.39% after one in-person hour. Multiple studies have documented measurable changes in brainwave patterns, heart rate variability, and autonomic nervous system function. In a business context, these are not abstract findings. They point toward the kind of physiological state from which different decisions become available — the state in which a pricing conversation that was previously fraught with anxiety becomes simply a conversation.
 
   
 

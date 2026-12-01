@@ -68,7 +68,7 @@ EFT — Emotional Freedom Techniques — is a clinically studied modality that c
 
   
 
-A landmark meta-analysis published in the *Journal of Nervous and Mental Disease* found that EFT produced significant reductions in anxiety and psychological distress across multiple clinical trials, with effect sizes that compared favourably to established therapeutic interventions. Research by Dr. Peta Stapleton has documented cortisol reductions of more than 43% in a single session. As of 2026, more than one hundred peer-reviewed studies have examined EFT's efficacy across a range of conditions, from PTSD and chronic pain to performance anxiety and burnout.
+A landmark meta-analysis published in the *Journal of Nervous and Mental Disease* found that EFT produced significant reductions in anxiety and psychological distress across multiple clinical trials, with effect sizes that compared favourably to established therapeutic interventions. In a randomized trial of 83 adults (Church, Yount and Brooks, 2012, *Journal of Nervous and Mental Disease*, 200(10):891-896), the group that received EFT showed an average cortisol drop of 24.39% after one in-person hour. As of 2026, more than one hundred peer-reviewed studies have examined EFT's efficacy across a range of conditions, from PTSD and chronic pain to performance anxiety and burnout.
 
   
 
