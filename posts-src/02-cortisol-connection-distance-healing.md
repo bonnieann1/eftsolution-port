@@ -16,7 +16,7 @@ The trial was randomized and included 83 nonclinical adults in three groups (Chu
 
   
 
-For high-achieving professionals who have spent years managing their stress responses through sheer discipline, this statistic tends to land quietly. Because it raises an uncomfortable possibility: the approach that has worked so far — pushing through, managing, optimising — was never actually clearing the cortisol load. It was suppressing it. And suppressed cortisol has a way of making itself known — in sleep disruption, in the anxiety that arrives without apparent cause, in the physical symptoms that surface just as the professional demands intensify.
+For high-achieving professionals who have spent years managing their stress responses through sheer discipline, this statistic tends to land quietly. Because it raises an uncomfortable possibility: the approach that has worked so far — pushing through, managing, optimizing — was never actually clearing the cortisol load. It was suppressing it. And suppressed cortisol has a way of making itself known — in sleep disruption, in the anxiety that arrives without apparent cause, in the physical symptoms that surface just as the professional demands intensify.
 
   
 
