@@ -98,7 +98,7 @@ For people who have tried multiple approaches to trauma and found that the relie
 
   
 
-This is also why the modality translates effectively to distance delivery. The mechanism — acupoint stimulation combined with cognitive focus on charged material — does not require physical proximity to operate. In more than a decade of remote practice, I have seen the work carry over to sessions conducted via video, with the client in their own space. The cortisol figure above was measured in person, not in remote sessions.
+This is also why the modality translates effectively to distance delivery. The mechanism — acupoint stimulation combined with cognitive focus on charged material — does not require physical proximity to operate. The cortisol figure above was measured in person, not in remote sessions.
 
   
 
