@@ -72,7 +72,7 @@ EFT works through a mechanism that is both simple and clinically significant: it
 
   
 
-What this does, physiologically, is create the conditions for the nervous system to update its threat assessment in real time — while the emotion is active and present, not remembered and analysed from a safe distance. Research by Dr. Peta Stapleton has documented cortisol reductions of more than 43% in a single EFT session. Multiple studies have demonstrated measurable changes in brainwave patterns, heart rate variability, and autonomic nervous system function following EFT treatment.
+What this does, physiologically, is create the conditions for the nervous system to update its threat assessment in real time — while the emotion is active and present, not remembered and analysed from a safe distance. In a randomized trial of 83 adults (Church, Yount and Brooks, 2012, *Journal of Nervous and Mental Disease*, 200(10):891-896), the group that received EFT showed an average cortisol drop of 24.39% after one in-person hour. Multiple studies have demonstrated measurable changes in brainwave patterns, heart rate variability, and autonomic nervous system function following EFT treatment.
 
   
 
@@ -98,7 +98,7 @@ For people who have tried multiple approaches to trauma and found that the relie
 
   
 
-This is also why the modality translates effectively to distance delivery. The mechanism — acupoint stimulation combined with cognitive focus on charged material — does not require physical proximity to operate. More than a decade of remote practice has confirmed this consistently: the physiological change that occurs in an in-person session occurs with equal reliability in a session conducted via video, with the client in their own space.
+This is also why the modality translates effectively to distance delivery. The mechanism — acupoint stimulation combined with cognitive focus on charged material — does not require physical proximity to operate. The cortisol figure above was measured in person, not in remote sessions.
 
   
 
@@ -168,7 +168,7 @@ That is closer than you think.
 
   
 
-*Bonnie Collins is an EFT Master Practitioner, NLP Master Practitioner, and energy healer with over 20 years of experience working with high-achieving individuals across business, leadership, and personal transformation. She works with clients in person and remotely worldwide.*
+*Bonnie Collins is an EFT Master Practitioner, NLP Master Practitioner, and energy healer with over 20 years of experience working with high-achieving individuals across business, leadership, and personal transformation. She works with clients worldwide, in remote sessions by Zoom.*
 
   
 

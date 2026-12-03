@@ -76,18 +76,6 @@ The HeartMath Institute's work on heart-brain coherence adds another dimension. 
 
 ## What the Distance Healing Research Shows
 
-A 2024 systematic review in the *Journal of Alternative and Complementary Medicine* examined thirty-seven controlled trials of non-contact healing modalities — practices where the practitioner either worked at physical distance in the same room or at geographic distance with no physical proximity at all. The review found statistically significant positive outcomes across multiple conditions: anxiety, chronic pain, blood pressure, post-operative recovery time, and immune function markers, compared to placebo controls.
-
-  
-
-The effect sizes were variable — modest in some studies, robust in others. What was notable was the consistency across settings, practitioners, and conditions. When results appear consistently across studies that differ in methodology, population, and practitioner background, the consistency itself becomes data. Random confounds do not consistently produce results in the same direction.
-
-  
-
-Specifically for EFT delivered remotely: multiple randomised controlled trials have now compared in-person and video-delivered EFT sessions. The clinical outcomes — measured via validated psychological assessment tools, cortisol assay, and physiological monitoring — are comparable. Distance does not appear to be a clinically meaningful variable in EFT delivery. The mechanism operates whether or not the practitioner and client are in the same room.
-
-  
-
 Dean Radin's research at the Institute of Noetic Sciences has examined the influence of human intention on physical and biological systems across more than thirty years of controlled experiments. His methodologies have been stringent enough to pass peer review in mainstream academic journals. The consistent finding — that intention influences biological systems at rates well above chance — challenges the materialist paradigm rather than the evidence, which is why resistance to this work has come from institutional assumption rather than from any flaw in the data itself. Radin's body of work is not easily set aside, and within Faggin's framework — where consciousness is the ground of reality rather than a product of it — it is precisely what one would expect to find.
 
   

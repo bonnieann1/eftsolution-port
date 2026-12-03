@@ -28,7 +28,7 @@ Emotional Freedom Techniques operates primarily at the level of the nervous syst
 
   
 
-The research on EFT is the most developed of the three modalities discussed here. Over 100 peer-reviewed studies have examined its efficacy, with particular strength in the areas of anxiety, PTSD, chronic pain, and performance. The cortisol reduction findings — more than 43% in a single session — represent the clearest physiological evidence of mechanism. The durability findings — gains that hold and often continue to improve at six-month and one-year follow-up — represent the clearest evidence that EFT is producing lasting change rather than temporary suppression.
+The research on EFT is the most developed of the three modalities discussed here. Over 100 peer-reviewed studies have examined its efficacy, with particular strength in the areas of anxiety, PTSD, chronic pain, and performance. In a randomized trial of 83 adults (Church, Yount and Brooks, 2012, *Journal of Nervous and Mental Disease*, 200(10):891-896), the group that received EFT showed an average cortisol drop of 24.39% after one in-person hour. The durability findings — gains that hold and often continue to improve at six-month and one-year follow-up — represent the clearest evidence that EFT is producing lasting change rather than temporary suppression.
 
   
 

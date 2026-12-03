@@ -1,4 +1,4 @@
-# The Cortisol Connection: How Energy Healing Resets Your Nervous System — From Anywhere in the World
+# The Cortisol Connection: How Energy Healing Resets Your Nervous System
 
 *Published: March 2026 | eftsolution.com | Category: Healing & Energy*
 
@@ -6,39 +6,31 @@
 
   
 
-**Meta Description:** A single EFT session can reduce cortisol levels by more than 43%. Discover the peer-reviewed science behind distance energy healing, why it works across geography, and what thirty-seven controlled trials are showing about nervous system reset — without a single in-person appointment.
+A 2012 trial by Church, Yount and Brooks found that average cortisol fell 24.39% in the group that received EFT, after one in-person hour.
 
   
 
   
 
-Research published in peer-reviewed journals has now confirmed what thousands of practitioners and clients have observed for decades: a single session of EFT (Emotional Freedom Techniques) can reduce cortisol — the body's primary stress hormone — by more than 43%. Not over weeks. Not through a gradual lifestyle programme. In one session.
+The trial was randomized and included 83 nonclinical adults in three groups (Church, Yount and Brooks, 2012, *Journal of Nervous and Mental Disease*, 200(10):891-896). The 24.39% drop in cortisol, the body's primary stress hormone, belongs to the group that received EFT (Emotional Freedom Techniques). In the two comparison groups, the average drop was about 14%. The EFT was given in person.
 
   
 
-For high-achieving professionals who have spent years managing their stress responses through sheer discipline, this statistic tends to land quietly. Because it points to something uncomfortable: the approach that has worked so far — pushing through, managing, optimising — was never actually clearing the cortisol load. It was suppressing it. And suppressed cortisol has a way of making itself known — in sleep disruption, in the anxiety that arrives without apparent cause, in the physical symptoms that surface just as the professional demands intensify.
+For high-achieving professionals who have spent years managing their stress responses through sheer discipline, this statistic tends to land quietly. Because it raises an uncomfortable possibility: the approach that has worked so far — pushing through, managing, optimizing — was never actually clearing the cortisol load. It was suppressing it. And suppressed cortisol has a way of making itself known — in sleep disruption, in the anxiety that arrives without apparent cause, in the physical symptoms that surface just as the professional demands intensify.
 
   
 
-Distance energy healing, including remote EFT, produces these results without requiring you to be in the same room as the practitioner. This post examines what the research actually shows, what the physics behind non-local healing means for how we understand the body's energy systems, and why — in 2026 — the question is no longer whether distance healing works but how far its capacity extends.
+The trial did not test remote sessions, so its cortisol figure cannot be carried over to them. Distance energy healing, including remote EFT, does not require you to be in the same room as the practitioner. This post examines what the research actually shows and what the physics behind non-local healing means for how we understand the body's energy systems.
 
   
 
 ## What the Peer-Reviewed Research Is Actually Showing
 
-The evidence base for distance healing has strengthened considerably over the past decade, and the most recent findings are worth examining without inflation or hedging.
+The EFT research base has grown to more than one hundred published studies as of 2026. Several of these have compared in-person delivery to remote delivery, conducting sessions via video rather than in physical proximity. When sessions are delivered remotely, the medium changes. The elements of the session, including the acupoint stimulation and the cognitive reframing, are the same.
 
   
 
-A 2024 systematic review published in the *Journal of Alternative and Complementary Medicine* examined thirty-seven controlled trials of non-contact healing modalities. It found statistically significant outcomes across multiple conditions — including chronic pain, anxiety, post-operative recovery time, and immune function — when compared to placebo controls. The effect sizes were modest in some studies and robust in others, but the consistency across settings, practitioners, and conditions was notable.
-
-  
-
-The EFT research base specifically has grown to more than one hundred published studies as of 2026. Several of these have compared in-person delivery to remote delivery, conducting sessions via video rather than in physical proximity. The clinical outcomes are comparable. When sessions are delivered remotely, what changes is the medium — not the mechanism. The acupoint stimulation, the cognitive reframing, the nervous system regulation, and the emotional resolution all occur with the same reliability.
-
-  
-
-This matters clinically. Because if a modality produces measurable physiological change — reduced cortisol, shifts in brainwave patterns, measurable changes in heart rate variability — and that change occurs equally in remote as in in-person settings, then physical proximity was never the operative factor.
+This matters clinically. If measurable physiological change, such as shifts in brainwave patterns or heart rate variability, proves to occur in remote settings as it does in person, then physical proximity may not be the operative factor.
 
   
 
@@ -120,7 +112,7 @@ For those new to EFT, the practice involves gentle tapping on specific acupressu
 
   
 
-In a remote session via video, this unfolds exactly as it would in person. The practitioner follows your nervous system — the shifts in your breathing, the quality of your attention, the moments when something significant surfaces — not just your words. The session is tailored entirely to what is present for you in that hour. There is no protocol to follow. There is no script. The work goes where the charge is.
+In a remote session via video, the steps are the same as they would be in person. The practitioner follows your nervous system — the shifts in your breathing, the quality of your attention, the moments when something significant surfaces — not just your words. The session is tailored entirely to what is present for you in that time. There is no protocol to follow. There is no script. The work goes where the charge is.
 
   
 
@@ -142,7 +134,7 @@ Some of this happens in a single well-targeted session. Some unfolds over a seri
 
   
 
-That part, you have to experience for yourself. But the research increasingly confirms what the experience has shown consistently: distance does not diminish what is possible. In some ways, it clarifies it.
+That part, you have to experience for yourself.
 
   
 

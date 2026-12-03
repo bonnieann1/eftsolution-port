@@ -54,7 +54,7 @@ For tension headaches and migraines specifically, multiple studies have document
 
   
 
-The mechanism is understood in terms that conventional medicine can follow. EFT reduces cortisol — confirmed by salivary cortisol assay at reductions of more than 43% in a single session in Dr. Peta Stapleton's research. Cortisol is both a trigger and a maintaining factor for migraine; it sensitises blood vessels and lowers the threshold at which a migraine episode initiates. Reducing the cortisol load reduces the sensitisation. The migraines become less frequent, less severe, or both.
+The proposed mechanism can be described in terms that conventional medicine can follow. In a randomized trial of 83 adults (Church, Yount and Brooks, 2012, *Journal of Nervous and Mental Disease*, 200(10):891-896), the group that received EFT showed an average cortisol drop of 24.39% after one in-person hour. The trial studied nonclinical adults, not people with migraine. Cortisol is both a trigger and a maintaining factor for migraine; it sensitizes blood vessels and lowers the threshold at which a migraine episode initiates. Reducing the cortisol load may reduce the sensitization, and the migraines may become less frequent, less severe, or both.
 
   
 
