@@ -1,4 +1,4 @@
-# Quantum Entanglement, Consciousness, and Distance Healing: What the Science Is Now Revealing
+# Quantum Entanglement, Consciousness, and Distance Healing: An Honest Look at the Science
 
 *Published: June 2026 | eftsolution.com*
 
@@ -6,15 +6,15 @@
 
   
 
-The relationship between quantum physics and energy healing is one of the most genuinely interesting areas of emerging scientific inquiry — and also one of the most poorly represented in popular conversation. Imprecise thinking on one side and reflexive dismissal on the other have together obscured a question that the evidence increasingly answers: healing can and does operate across distance, and the theoretical framework for understanding why is now more developed than most people realise.
+The relationship between quantum physics and energy healing is one of the most genuinely interesting areas of emerging scientific inquiry — and also one of the most poorly represented in popular conversation. Imprecise thinking on one side and reflexive dismissal on the other have together hidden a genuinely interesting question: what, if anything, connects two people working together at a distance?
 
   
 
-This post is an attempt to do something different: to examine what the peer-reviewed research actually demonstrates, to be honest about where the evidence is strong and where it is still provisional, and to explain why — even with those caveats in place — the case for the biological plausibility of distance healing is considerably more robust than the mainstream conversation currently acknowledges.
+This post looks at what has actually been published, says plainly where the science is established and where it is not, and keeps my own experience separate from both.
 
   
 
-I have been working with clients at distance for many years. What I have observed in sessions is consistent and real. I also believe that practitioners do their field a disservice when they reach for physics metaphors they cannot substantiate. So what follows is an attempt at genuine intellectual honesty on a topic that deserves it.
+I have been working with clients remotely for many years. It is the heart of my practice, and I take it seriously. I also believe that practitioners do their field a disservice when they reach for physics metaphors they cannot substantiate. So what follows is an attempt at genuine intellectual honesty on a topic that deserves it.
 
   
 
@@ -28,7 +28,7 @@ The phenomenon works as follows: when two particles interact, they become correl
 
   
 
-What quantum physics demonstrates is that the universe is not organised the way classical Newtonian physics assumed — with each object existing as a discrete, isolated entity entirely separate from every other. The picture that emerges is of a reality that is fundamentally more interconnected, more relational, and more responsive to observation than the classical model allowed.
+What quantum physics demonstrates is that the universe is not organized the way classical Newtonian physics assumed — with each object existing as a discrete, isolated entity entirely separate from every other. The picture that emerges is of a reality that is fundamentally more interconnected, more relational, and more responsive to observation than the classical model allowed.
 
   
 
@@ -44,73 +44,65 @@ The significance of this for distance healing is not small. If consciousness is 
 
   
 
-Faggin's framework is not speculative mysticism. It is a rigorous theoretical position developed by a physicist of the first rank — co-author with Giacomo Mauro D'Ariano of a peer-reviewed paper on consciousness and free will published in *Artificial Intelligence Versus Natural Intelligence* (Springer, 2022), and a dedicated advocate for scientific research into consciousness through the Faggin Foundation. His central conclusion — that consciousness must be an irreducible property of the elementary constituents of everything — transforms the question from "how can a healer's intention reach someone across a distance?" to something more fundamental: two conscious beings are not, at the deepest level of reality, separated in the way their physical bodies are.
+Faggin's framework is a serious philosophical position from a physicist of the first rank. It is also a minority view, and I'd rather say so than overstate it. His central conclusion — that consciousness must be an irreducible property of the elementary constituents of everything — transforms the question from "how can a healer's intention reach someone across a distance?" to something more fundamental: two conscious beings are not, at the deepest level of reality, separated in the way their physical bodies are.
 
   
 
-What quantum physics does, in this light, is not merely suggest that non-local connections exist between particles. It points toward a picture of reality in which connection — including the connection between practitioner and client in a distance healing session — is the prior condition, and separation is the layer that sits above it. Faggin's work provides the theoretical framework for understanding why.
+What quantum physics does, in this light, is not merely suggest that non-local connections exist between particles. It points toward a picture of reality in which connection — including the connection between practitioner and client in a distance healing session — is the prior condition, and separation is the layer that sits above it. Faggin's work offers one way of thinking about why that might be.
 
   
 
-## The Biofield: Where the Evidence Is Stronger
+## The Biofield
 
-While quantum entanglement provides interesting theoretical scaffolding, the more directly relevant science for understanding how distance healing might operate lies in biofield research — and here the evidence is considerably more developed.
-
-  
-
-The human body generates measurable electromagnetic fields. The heart's field is the largest, extending several feet beyond the body surface and detectable with standard magnetocardiography equipment. The brain generates its own field, measurable via magnetoencephalography. These are not subtle or disputed phenomena — they are measured routinely in clinical settings. What is less routinely discussed is that these fields carry information, respond dynamically to emotional states, and can be detected by instruments positioned at a distance from the body.
+While quantum entanglement provides interesting theoretical scaffolding, biofield research looks at something closer to home: the fields the body itself produces.
 
   
 
-The National Cancer Institute formally defines the biofield as "the organisation of biological function through electromagnetic, acoustic, and subtle energy fields." This definition is included in the NCI's dictionary of integrative medicine — it is not alternative medicine literature, it is the American government's primary cancer research institution acknowledging that the body's biological function is partially organised through fields that extend beyond the skin.
+The human body generates measurable electromagnetic fields. The heart's field is the largest, extending several feet beyond the body surface and detectable with standard magnetocardiography equipment. The brain generates its own field, measurable via magnetoencephalography. These are not subtle or disputed phenomena — they are measured routinely in clinical settings.
 
   
 
-Research by biophysicist Fritz-Albert Popp on biophoton emissions — light particles produced by living cells — has demonstrated that these emissions are coherent, ordered, and appear to play a role in biological communication. Living systems, in Popp's work, are not merely chemical machines; they are light-emitting, field-generating, field-responsive entities. The implications for how we understand biological influence across distance are significant, and the research base supporting this picture has grown substantially since Popp's initial findings in the 1970s.
+Biophysicist Fritz-Albert Popp spent decades studying biophotons, the very faint light that living cells give off. His work is still debated, but it is a fascinating part of a wider picture of living systems as more than chemistry.
 
   
 
-The HeartMath Institute's work on heart-brain coherence adds another dimension. When an individual enters a state of genuine physiological coherence — measurable through specific heart rate variability patterns — their electromagnetic field expands and becomes more stable. HeartMath researchers have also documented what they call "non-local heart connections": measurable physiological responses in one person when another, at distance, holds a coherent focus on them. These studies are controlled, replicated, and peer-reviewed.
+The HeartMath Institute studies heart rate variability and what it calls coherence, a steadier heart rhythm linked with calm, focused states. If this area interests you, their work is worth reading for yourself.
 
   
 
-## What the Distance Healing Research Shows
+## The Research on Intention
 
-Dean Radin's research at the Institute of Noetic Sciences has examined the influence of human intention on physical and biological systems across more than thirty years of controlled experiments. His methodologies have been stringent enough to pass peer review in mainstream academic journals. The consistent finding — that intention influences biological systems at rates well above chance — challenges the materialist paradigm rather than the evidence, which is why resistance to this work has come from institutional assumption rather than from any flaw in the data itself. Radin's body of work is not easily set aside, and within Faggin's framework — where consciousness is the ground of reality rather than a product of it — it is precisely what one would expect to find.
+Dean Radin at the Institute of Noetic Sciences has spent more than thirty years running controlled experiments on intention and physical systems. His findings are contested, and the debate is ongoing. I mention his work because it is part of the conversation, not because it settles it.
 
   
 
 ## What the Emerging Consciousness Research Is Adding
 
-The theoretical framework Faggin provides is now being met by empirical work of increasing precision. A 2025 peer-reviewed study published in *Computational and Structural Biotechnology Journal* examined quantum entanglement effects on consciousness directly, using 106 monozygotic twin pairs in a controlled experiment conducted via the IBM Brisbane quantum supercomputer. The researchers designed two distinct two-qubit circuits — one entangled, one not — and found that the entanglement of qubits in the experimental group explained 13.5% of the variance in conscious learning accuracy under nonlocal conditions, with the Quantum-Multilinear Integrated Coefficient capturing up to a 31.6% increase in variance across twin responses. Neuroplasticity markers moved in parallel.
+Researchers are also beginning to design experiments that ask whether quantum effects play any part in consciousness. It is early work, and I'd treat any single result with care.
 
   
 
-This is not a study about healing. It is a study about quantum entanglement and consciousness, conducted with the rigour of peer-reviewed experimental science. Its findings support what Faggin's theoretical work predicts: that consciousness is not sealed within the skull but participates in quantum-level correlations that operate beyond the boundaries of individual bodies.
-
-  
-
-The direction of travel in this research is consistent. Consciousness is not an isolated product of individual nervous systems. It participates in a field that is non-local in its fundamental character. Distance healing, in this picture, is not an anomaly that requires a special explanation — it is a natural consequence of what consciousness actually is.
+If Faggin's picture of consciousness holds, distance would matter far less than we usually assume. That is a big if, and I hold it as an open question.
 
   
 
 ## What This Means in Practice
 
-For a client booking a distance session, the practical upshot is this: the research does not give you a reason to be less confident in remote work than in-person work. If anything, the comparison studies suggest that what matters is the quality of the practitioner's presence, the precision of the technique, and the depth of the therapeutic relationship — none of which are diminished by geography.
+For anyone booking a remote session, here is what I can say plainly: what matters most is the quality of attention, the precision of the technique and the trust between us. None of those depend on being in the same room.
 
   
 
-What I bring to a distance session is the same thing I bring to every session: over 20 years of practice, a genuine attunement to what is happening in your nervous system in real time, and the technical precision to work with what surfaces rather than what was expected. The field between us is real. The work that happens within it is real. And the outcomes — in sleep, in clarity, in the patterns that finally shift — are measurable in the only way that ultimately matters: in your life.
+What I bring to a remote session is what I bring to every session: 20+ years as an energy healer, close attention to what is surfacing for you as we work, and the precision to follow what comes up rather than what was expected. What you take from it is yours to notice, in your own life and on your own terms.
 
   
 
-The science is not merely catching up to the experience of practitioners and clients. It is beginning to provide the theoretical framework within which that experience makes complete sense. Faggin's work, the emerging consciousness research, and the biofield evidence together point toward the same conclusion: that the connection between a practitioner and a client across distance is not an approximation of what happens in the same room. It is the same thing — because at the level where healing operates, the room was never the relevant boundary.
+None of this proves anything about remote sessions, and I won't pretend it does. What it does is make the question worth asking with an open mind. For me, the room has never been the boundary that matters most.
 
   
 
   
 
-*Bonnie Collins is an EFT Master Practitioner and NLP Master Practitioner with over 20 years of practice. She works with clients globally via distance sessions, and has been practising remotely since long before it became the standard mode of therapeutic delivery.*
+*Bonnie Collins is an EFT Master Practitioner and NLP Master Practitioner with 20+ years as an energy healer. She works with clients around the world through remote sessions by Zoom, and was working remotely long before it became common.*
 
   
 
