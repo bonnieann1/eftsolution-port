@@ -120,19 +120,43 @@ The following are drawn directly from testimonials published at eftsolution.com/
 
   
 
-**The lifelong skeptic with multiple serious health conditions.** Steve Katz describes himself as someone who has been skeptical about these things all his life. He came to sessions carrying IBS, type 2 diabetes with hypoglycemic episodes, serious coughing from interstitial lung disease, ocular migraines, and an essential tremor in his hands — all simultaneously, while away from home in Mexico. He agreed to try after watching his wife's severe knee pain diminish significantly following a single session. The work was done entirely at distance. We communicated weekly, following what surfaced, adjusting as his system responded. Over the course of the engagement, he reported his diabetes came under better control, his stomach settled, the tremor became minimal, the coughing reduced significantly, and he lost weight. His verdict, from a lifelong skeptic: "I'm a little less skeptical now." — *Steve Katz*
+“Bonnie helped me get through all these problems to the point where my diabetes is now under control, I lost some weight, my stomach is now fine, I don’t have a bad tremor anymore, and my coughing has become minimal. She did all of this with gentleness and patience.”
 
   
 
-**The client who followed the thread back to what she had not expected to find.** P.C. arrived carrying emotional weight that had shaped her sleep, her sense of purpose, and her capacity to stay present in difficult moments. In session, we returned to some of her earliest memories — not with dread, but with curiosity and without judgment. As one memory surfaced, others connected to it, the thread leading further than either of us had anticipated at the outset. The physical releases were tangible: heat and tingling moving through the body, sometimes the need to stand and move as something long-held finally discharged. She describes her daily life now as more precious and more connected, and traces that change directly to the willingness of both of them to follow the thread wherever it led. — *P.C., New York*
+**Steve Katz · Connecticut**
 
   
 
-**The bestselling author who discovered what had been hidden.** Kim Griffith, an international bestselling author, described the work as having an amazing way of tapping into the darkest corners of the mind — the places where, as she put it, you have hidden things even from yourself. Over eleven weeks, the limiting beliefs and patterns that had kept her feeling cocooned began to shift — gradually at first, then unmistakably. She described the process as one she did not even realise was happening until one day the clarity arrived. "I am not the same person who began eleven weeks ago," she wrote, "but have grown into a better, happier, more comfortable version of me." — *Kim Griffith, International Bestselling Author*
+*Individual results vary.*
 
   
 
-**The professional who came feeling stuck and left with a different sense of what was possible.** Mona Sharma, a Regional Vice President working in health and wellness, arrived describing a persistent feeling of being stuck — something her professional knowledge of holistic practice had identified but never given her the tools to release. In one session, following the thread from the surface complaint to the specific limiting belief operating beneath it, the pattern cleared. She described stepping into a bigger version of herself — not through effort or strategy, but through the release of what had been in the way. "I no longer feel stuck," she wrote. — *Mona Sharma, Regional Vice President, Arbonne*
+“Bonnie is a gentle and gifted healer whose wide breadth of knowledge and intuitive insights inform her unique and powerful work. As a result of my sessions with her I experience my day-to-day life as something more precious, connected and spiritual. I have an increased sense of purpose and a larger view of my life. I can sleep better, I am not waking up with lower back pain, and I can breathe more deeply.”
+
+  
+
+**P.C. · New York**
+
+  
+
+*Individual results vary.*
+
+  
+
+“Working with Bonnie is a most transformative experience. She has an amazing way of tapping into the darkest corners of your mind where you have hidden those limiting beliefs and lies that prevent you from living your most authentic life. I am not the same person who began eleven weeks ago, but have grown into a better, happier version of me.”
+
+  
+
+**Kim Griffith · International Best Selling Author**
+
+  
+
+“Bonnie’s method is simple to follow and her guidance and empathy allowed me to clear deeper emotions that were no longer serving me. Because of clearing this limiting belief, I’ve stepped into a bigger version of myself and who I want to be in this world. I no longer feel stuck.”
+
+  
+
+**Mona Sharma · Yoga, Nutrition, Beauty**
 
   
 

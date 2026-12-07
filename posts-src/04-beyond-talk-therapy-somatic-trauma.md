@@ -168,7 +168,7 @@ That is closer than you think.
 
   
 
-*Bonnie Collins is an EFT Master Practitioner, NLP Master Practitioner, and energy healer with over 20 years of experience working with high-achieving individuals across business, leadership, and personal transformation. She works with clients in person and remotely worldwide.*
+*Bonnie Collins is an EFT Master Practitioner, NLP Master Practitioner, and energy healer with over 20 years of experience working with high-achieving individuals across business, leadership, and personal transformation. She works with clients worldwide, in remote sessions by Zoom.*
 
   
 
