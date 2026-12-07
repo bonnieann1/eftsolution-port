@@ -98,7 +98,7 @@ Tapping is one way to work with grief and anger after a relationship ends, inclu
 
   
 
-Working with that charge does not erase the loss or the love. The intention is to let the grief move, and to leave behind what belongs: the learning, the love, the changed person.
+Working with the emotional charge of a loss does not erase the loss or the love. The intention is to let the grief move, and to leave behind what belongs: the learning, the love, the changed person.
 
   
 

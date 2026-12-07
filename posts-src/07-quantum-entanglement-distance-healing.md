@@ -52,9 +52,9 @@ What quantum physics does, in this light, is not merely suggest that non-local c
 
   
 
-## The Biofield: Where the Evidence Is Stronger
+## The Biofield
 
-While quantum entanglement provides interesting theoretical scaffolding, the more directly relevant science for understanding how distance healing might operate lies in biofield research — and here the evidence is considerably more developed.
+While quantum entanglement provides interesting theoretical scaffolding, biofield research looks at something closer to home: the fields the body itself produces.
 
   
 
@@ -82,7 +82,7 @@ Researchers are also beginning to design experiments that ask whether quantum ef
 
   
 
-If that picture holds, distance would matter far less than we usually assume. That is a big if, and I hold it as an open question.
+If Faggin's picture of consciousness holds, distance would matter far less than we usually assume. That is a big if, and I hold it as an open question.
 
   
 
