@@ -125,7 +125,8 @@ PAGES = {
 # on or after its date. netlify.toml has a daily scheduled build so that
 # happens without anyone touching it. See SNAGS S-28.
 #
-# Backfilled June–July, then weekly from September. Change a date here and the
+# Backfilled June–July, then weekly from September. Posts 14 to 23 weekly on
+# Wednesdays from 9 December 2026 (Bonnie, 6 Dec 2026). Change a date here and the
 # post moves; that is the only place a publication date lives.
 SCHEDULE = {
     "01": "2026-06-01",
@@ -141,6 +142,16 @@ SCHEDULE = {
     "11": "2026-10-05",
     "12": "2026-10-12",
     "13": "2026-10-26",
+    "14": "2026-12-09",
+    "15": "2026-12-16",
+    "16": "2026-12-23",
+    "17": "2026-12-30",
+    "18": "2027-01-06",
+    "19": "2027-01-13",
+    "20": "2027-01-20",
+    "21": "2027-01-27",
+    "22": "2027-02-03",
+    "23": "2027-02-10",
 }
 
 
