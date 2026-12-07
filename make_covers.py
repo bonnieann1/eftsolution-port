@@ -32,6 +32,16 @@ COVERS = {
     "nlp-eft-energy-healing-difference":            ("orbit-art.jpg",           0.15, 0.60, 1.20, CREAM, 0.10),
     "relationship-healing-without-couples-therapy": ("botanical-still-life.jpg",0.80, 0.30, 1.15, GOLD,  0.10),
     "how-to-choose-an-energy-healer":               ("hero-water-ripple.jpg",   0.40, 0.65, 1.35, CREAM, 0.11),
+    "fear-of-being-found-out":                      ("botanical-still-life.jpg",0.10, 0.20, 1.20, INK,   0.10),
+    "when-nothing-feels-like-enough":               ("hero-water-ripple.jpg",   0.05, 0.30, 1.30, GOLD,  0.09),
+    "why-capable-people-wait-to-ask-for-help":      ("orbit-art.jpg",           0.90, 0.20, 1.25, SAGE,  0.11),
+    "who-you-are-when-the-work-stops":              ("botanical-still-life.jpg",0.95, 0.75, 1.25, SAGE,  0.12),
+    "when-results-never-match-the-effort":          ("hero-water-ripple.jpg",   0.70, 0.85, 1.20, GOLD,  0.10),
+    "receiving-without-guilt":                      ("orbit-art.jpg",           0.40, 0.10, 1.35, CREAM, 0.12),
+    "what-tapping-is-a-first-explainer":            ("botanical-still-life.jpg",0.50, 0.10, 1.40, CREAM, 0.09),
+    "the-inner-critic-and-how-a-pattern-is-built":  ("orbit-art.jpg",           0.85, 0.85, 1.20, INK,   0.13),
+    "grief-that-does-not-follow-the-timeline":      ("hero-water-ripple.jpg",   0.30, 0.15, 1.15, SAGE,  0.14),
+    "what-a-remote-session-is-like":                ("botanical-still-life.jpg",0.30, 0.90, 1.15, GOLD,  0.08),
 }
 
 
