@@ -42,6 +42,16 @@ CATEGORIES = {
     "11": "Relationships",
     "12": "Working together",
     "13": "Body & symptoms",
+    "14": "Mindset & emotional freedom",
+    "15": "Mindset & emotional freedom",
+    "16": "Mindset & emotional freedom",
+    "17": "Mindset & emotional freedom",
+    "18": "Work & money",
+    "19": "Work & money",
+    "20": "Working together",
+    "21": "Mindset & emotional freedom",
+    "22": "Relationships",
+    "23": "Working together",
 }
 
 # Every outbound link in the source points at a bare domain. On the site they

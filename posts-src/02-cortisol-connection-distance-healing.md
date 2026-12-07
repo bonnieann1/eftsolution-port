@@ -26,11 +26,11 @@ The trial did not test remote sessions, so its cortisol figure cannot be carried
 
 ## What the Peer-Reviewed Research Is Actually Showing
 
-The EFT research base has grown to more than one hundred published studies as of 2026. Several of these have compared in-person delivery to remote delivery, conducting sessions via video rather than in physical proximity. When sessions are delivered remotely, the medium changes. The elements of the session, including the acupoint stimulation and the cognitive reframing, are the same.
+The EFT research base has grown to more than one hundred published studies as of 2026. Several of these have compared in-person delivery to remote delivery, conducting sessions via video rather than in physical proximity. That comparison work does not settle whether remote outcomes are the same, and the cortisol trial above was not part of it. When sessions are delivered remotely, the medium changes. The elements of the session, including the acupoint stimulation and the cognitive reframing, are the same.
 
   
 
-This matters clinically. If measurable physiological change, such as shifts in brainwave patterns or heart rate variability, proves to occur in remote settings as it does in person, then physical proximity may not be the operative factor.
+This matters clinically. If measurable physiological change, such as shifts in brainwave patterns or heart rate variability, proves to occur in remote settings as it does in person, then physical proximity may not be the operative factor. The cortisol trial cannot answer that question.
 
   
 
