@@ -38,3 +38,14 @@
 @media (min-width: 640px) {
   .post-body h2 { font-size: 2.4rem; }
 }
+
+/* The homepage "20+" badge uses -right-7, which hangs 28px past the portrait.
+   On a 390px screen that overhang is wider than the container padding and the
+   page scrolls sideways. From the small breakpoint up, the hang is unchanged.
+   Kept in both src.css and shared.css so a Tailwind recompile reproduces it. */
+@media (max-width: 639px) {
+  .portrait-offset {
+    right: 0.5rem;
+    bottom: 0.5rem;
+  }
+}

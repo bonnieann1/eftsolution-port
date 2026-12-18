@@ -20,6 +20,7 @@ Nothing here needs Node or npm. The stylesheet is pre-compiled — see README.md
 
 import base64
 import datetime
+import html
 import json
 import pathlib
 import re
@@ -284,26 +285,146 @@ def flat_name(path: str) -> str:
     return "index.html" if path == "/" else path.strip("/").replace("/", "-") + ".html"
 
 
+def json_ld(data: dict) -> str:
+    """JSON-LD as JSON, not HTML.
+
+    An earlier builder HTML-escaped quotes inside the script, so a description
+    that contained a quotation mark was stored as the literal text &quot;.
+    Script contents are not entity-decoded. json.dumps keeps the text intact,
+    and "<" is escaped so a stray closing script tag cannot break the page.
+    """
+    payload = json.dumps(data, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    return f'    <script type="application/ld+json">\n{payload}\n    </script>'
+
+
 def post_schema(path: str, headline: str, desc: str, published: str, card: str) -> str:
     url = f"{SITE}{path}"
-    return (
-        '    <script type="application/ld+json">\n{\n'
-        '  "@context": "https://schema.org",\n'
-        '  "@type": "BlogPosting",\n'
-        f'  "@id": "{url}#post",\n'
-        f'  "headline": "{esc(headline)}",\n'
-        f'  "description": "{esc(desc)}",\n'
-        f'  "url": "{url}",\n'
-        f'  "mainEntityOfPage": "{url}",\n'
-        f'  "datePublished": "{published}",\n'
-        f'  "dateModified": "{published}",\n'
-        f'  "image": "{SITE}/assets/{card}",\n'
-        '  "inLanguage": "en",\n'
-        '  "author": {"@id": "https://eftsolution.com/#bonnie"},\n'
-        '  "publisher": {"@id": "https://eftsolution.com/#organization"},\n'
-        '  "isPartOf": {"@id": "https://eftsolution.com/#website"}\n'
-        "}\n    </script>"
+    return json_ld(
+        {
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            "@id": f"{url}#post",
+            "headline": headline,
+            "description": desc,
+            "url": url,
+            "mainEntityOfPage": url,
+            "datePublished": published,
+            "dateModified": published,
+            "image": f"{SITE}/assets/{card}",
+            "inLanguage": "en",
+            "author": {"@id": "https://eftsolution.com/#bonnie"},
+            "publisher": {"@id": "https://eftsolution.com/#organization"},
+            "isPartOf": {"@id": "https://eftsolution.com/#website"},
+        }
     )
+
+
+def visible_text(fragment: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", fragment)
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+# Questions already printed on these pages. The count is asserted at build
+# time so a markup change cannot silently drop the FAQPage schema.
+FAQ_COUNTS = {"/services/": 5, "/consultation/": 5}
+FAQ_RE = re.compile(
+    r"<details\b[^>]*>\s*<summary\b[^>]*>\s*<span>(.*?)</span>.*?</summary>\s*<p\b[^>]*>(.*?)</p>",
+    re.S,
+)
+
+
+def faq_schema(path: str, content: str) -> str:
+    pairs = [(visible_text(q), visible_text(a)) for q, a in FAQ_RE.findall(content)]
+    expected = FAQ_COUNTS.get(path)
+    if expected is not None and len(pairs) != expected:
+        raise SystemExit(
+            f"{path} FAQ schema expected {expected} questions, found {len(pairs)}"
+        )
+    if not pairs:
+        return ""
+    return json_ld(
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": f"{SITE}{path}#faq",
+            "url": f"{SITE}{path}",
+            "isPartOf": {"@id": "https://eftsolution.com/#website"},
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": question,
+                    "acceptedAnswer": {"@type": "Answer", "text": answer},
+                }
+                for question, answer in pairs
+            ],
+        }
+    )
+
+
+# Names, prices, and session lines copied from pages/services.html. The build
+# refuses to emit them if that page no longer contains the same strings.
+PACKAGES = [
+    {
+        "name": "The Clarity Package",
+        "price": "$1,795",
+        "sessions": "3 × 90-minute Zoom coaching sessions",
+        "url": f"{SITE}/services/#clarity",
+    },
+    {
+        "name": "Step Into Abundance",
+        "price": "$2,995",
+        "sessions": "5 × 90-minute Zoom coaching sessions",
+        "url": f"{SITE}/services/#abundance",
+    },
+    {
+        "name": "The VIP Success Package",
+        "price": "$4,495",
+        "sessions": "10 × 90-minute Zoom coaching sessions",
+        "url": f"{SITE}/services/#vip",
+    },
+]
+
+
+def offers_schema(content: str) -> str:
+    for pkg in PACKAGES:
+        for fact in (pkg["name"], pkg["price"], pkg["sessions"]):
+            if fact not in content:
+                raise SystemExit(
+                    f"services page no longer contains {fact!r}; "
+                    "package structured data was not updated"
+                )
+    return json_ld(
+        {
+            "@context": "https://schema.org",
+            "@type": "ProfessionalService",
+            "@id": "https://eftsolution.com/#practice",
+            "name": "EFT solution",
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": "EFT solution packages",
+                "itemListElement": [
+                    {
+                        "@type": "Offer",
+                        "name": pkg["name"],
+                        "url": pkg["url"],
+                        "description": f"{pkg['sessions']}. {pkg['price']}.",
+                    }
+                    for pkg in PACKAGES
+                ],
+            },
+        }
+    )
+
+
+def image_size(path: pathlib.Path):
+    try:
+        from PIL import Image
+    except ImportError:
+        return None
+    if not path.exists():
+        return None
+    with Image.open(path) as im:
+        return im.size
 
 
 def pretty_date(iso: str) -> str:
@@ -400,6 +521,24 @@ def build() -> int:
 
         # mark the current page in the nav so it isn't a self-link
         nav = header.replace(f'href="{path}"', f'href="{path}" aria-current="page"')
+        content = frag.read_text(encoding="utf-8")
+
+        extras = []
+        if published:
+            extras.append(post_schema(path, title, desc, published, card_img))
+        faq = faq_schema(path, content)
+        if faq:
+            extras.append(faq)
+        if path == "/services/":
+            extras.append(offers_schema(content))
+
+        size = image_size(ROOT / "assets" / card_img)
+        ogsize = ""
+        if size:
+            ogsize = (
+                f'    <meta property="og:image:width" content="{size[0]}" />\n'
+                f'    <meta property="og:image:height" content="{size[1]}" />'
+            )
 
         out = (
             template.replace("{{CSS}}", css)
@@ -409,7 +548,7 @@ def build() -> int:
             .replace("{{SCRIPT}}", script)
             .replace("{{CONSENT}}", consent)
             .replace("{{GTM_ID}}", GTM_ID)
-            .replace("{{CONTENT}}", frag.read_text(encoding="utf-8"))
+            .replace("{{CONTENT}}", content)
             .replace("{{POSTLIST}}", postlist)
             .replace("{{POSTDATE}}", pretty_date(published) if published else "")
             .replace("{{TITLE}}", esc(title))
@@ -420,10 +559,8 @@ def build() -> int:
             .replace("{{OGTYPE}}", "article" if published else "website")
             .replace("{{OGIMAGE}}", card_img)
             .replace("{{OGIMAGEALT}}", esc(card_alt))
-            .replace(
-                "{{HEAD_EXTRA}}",
-                post_schema(path, title, desc, published, card_img) if published else "",
-            )
+            .replace("{{OGSIZE}}", ogsize)
+            .replace("{{HEAD_EXTRA}}", "\n".join(extras))
         )
 
         name = out_name(path)
@@ -441,6 +578,7 @@ def build() -> int:
     write_redirects()
     write_headers()
     write_sitemap()
+    copy_llms()
     write_preview()
 
     for path, name, size in built:
@@ -616,6 +754,9 @@ def write_sitemap() -> None:
         encoding="utf-8",
     )
     (DIST / "robots.txt").write_text(
+        "# Standard search crawlers and AI discovery crawlers are allowed.\n"
+        "# Thank-you and the 404 page are utility URLs, not content.\n"
+        "# A plain-language summary for assistants: https://eftsolution.com/llms.txt\n"
         "User-agent: *\n"
         "Allow: /\n"
         "Disallow: /thank-you/\n"
@@ -624,6 +765,18 @@ def write_sitemap() -> None:
         encoding="utf-8",
     )
     print(f"  sitemap   {len(rows)} URL(s) -> dist/sitemap.xml")
+
+
+def copy_llms() -> None:
+    """Publish llms.txt at the site root, next to robots.txt."""
+    src = ROOT / "llms.txt"
+    if not src.exists():
+        raise SystemExit("llms.txt is missing from the repo root")
+    text = src.read_text(encoding="utf-8")
+    if "Bonnie Collins" not in text or "eftsolution.com" not in text:
+        raise SystemExit("llms.txt does not name Bonnie Collins and eftsolution.com")
+    (DIST / "llms.txt").write_text(text, encoding="utf-8")
+    print("  llms.txt  -> dist/llms.txt")
 
 
 def write_preview() -> None:

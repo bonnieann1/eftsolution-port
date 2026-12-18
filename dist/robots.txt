@@ -1,3 +1,6 @@
+# Standard search crawlers and AI discovery crawlers are allowed.
+# Thank-you and the 404 page are utility URLs, not content.
+# A plain-language summary for assistants: https://eftsolution.com/llms.txt
 User-agent: *
 Allow: /
 Disallow: /thank-you/

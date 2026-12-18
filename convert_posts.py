@@ -117,8 +117,25 @@ def blocks(md: str):
 
 
 def is_byline(text: str) -> bool:
+    """Document furniture, not the essay.
+
+    Most posts open with "*Published: …*". Post 04 uses
+    "*by Bonnie Collins | eftsolution.com | April 2026*" instead, which
+    used to become both the first paragraph and the meta description.
+    """
     t = text.strip("*_ ").lower()
-    return t.startswith("published") and len(t) < 90
+    if len(t) > 180:
+        return False
+    if t.startswith("published"):
+        return True
+    if t.startswith("by ") and "eftsolution.com" in t:
+        return True
+    return False
+
+
+def is_meta_blurb(text: str) -> bool:
+    """A drafted search blurb left in the Google Doc. Not reader content."""
+    return text.strip("*_ ").lower().startswith("meta description")
 
 
 def is_keywords(text: str) -> bool:
@@ -155,7 +172,7 @@ def convert(path: pathlib.Path) -> dict:
 
     for kind, text in blocks(md):
         if kind == "p":
-            if is_byline(text) or is_keywords(text):
+            if is_byline(text) or is_keywords(text) or is_meta_blurb(text):
                 continue
             if is_bio(text):
                 bio = text
@@ -198,7 +215,7 @@ def convert(path: pathlib.Path) -> dict:
       <div class="mt-8 flex items-center gap-2 text-sm text-sage"><svg class="i" width="15" height="15" aria-hidden="true"><use href="#i-calendar-days"/></svg>{{{{POSTDATE}}}}</div>
 
       <figure class="mt-12">
-        <img src="/assets/{cover}" alt="" width="1400" height="933" class="aspect-[3/2] w-full object-cover" />
+        <img src="/assets/{cover}" alt="{html.escape(title, quote=True)}" width="1400" height="933" class="aspect-[3/2] w-full object-cover" />
       </figure>
 
       <div class="mt-12 grid gap-12 lg:grid-cols-[1fr_0.34fr]">
