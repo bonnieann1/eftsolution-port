@@ -22,6 +22,7 @@ by Tailwind and committed, so a class added to a page by hand would otherwise ha
 no CSS and fail silently in the browser. See README.md — "The stylesheet".
 """
 
+import json
 import pathlib
 import re
 import sys
@@ -237,6 +238,76 @@ def main() -> int:
                 fail(f"{url} lazy-loads the GHL embed "
                      f"{name.group(1) if name else '(unnamed)'} — a booking or "
                      f"lead form must not depend on a viewport heuristic")
+
+    # ---- 11  titles, descriptions, canonicals, headings, JSON-LD -----------
+    for url, html in docs.items():
+        titles = re.findall(r"<title>(.*?)</title>", html, re.S)
+        if len(titles) != 1 or not titles[0].strip():
+            fail(f"{url}  expected one non-empty <title>, found {len(titles)}")
+        descs = re.findall(r'<meta name="description" content="([^"]*)"', html)
+        if len(descs) != 1 or not descs[0].strip():
+            fail(f"{url}  expected one meta description, found {len(descs)}")
+        elif descs[0].lower().startswith("meta description"):
+            fail(f"{url}  meta description still starts with the label 'Meta Description'")
+        elif descs[0].lower().startswith("by bonnie collins"):
+            fail(f"{url}  meta description is a byline, not a summary of the page")
+        cans = re.findall(r'<link rel="canonical" href="([^"]+)"', html)
+        expected = f"https://eftsolution.com{url}"
+        if cans != [expected]:
+            fail(f"{url}  canonical is {cans!r}, expected {[expected]!r}")
+        main = re.search(r"<main\b[^>]*>(.*)</main>", html, re.S)
+        if not main:
+            fail(f"{url}  has no <main>")
+            continue
+        levels = [int(n) for n in re.findall(r"<h([1-6])\b", main.group(1))]
+        if levels.count(1) != 1:
+            fail(f"{url}  expected one h1 in <main>, found {levels.count(1)}")
+        prev = 0
+        for level in levels:
+            if prev and level > prev + 1:
+                fail(f"{url}  heading h{level} skips a level after h{prev}")
+                break
+            prev = level
+        for tag in re.findall(r"<img\b[^>]*>", html):
+            if not re.search(r"\balt=", tag):
+                src = re.search(r'src="([^"]*)"', tag)
+                fail(f"{url}  image missing alt: {src.group(1) if src else tag[:80]}")
+        for block in re.findall(
+            r'<script type="application/ld\+json">(.*?)</script>', html, re.S
+        ):
+            if "&quot;" in block or "&amp;" in block:
+                fail(f"{url}  JSON-LD contains HTML entities, so the text is not the intended sentence")
+            try:
+                json.loads(block)
+            except json.JSONDecodeError as exc:
+                fail(f"{url}  JSON-LD does not parse: {exc}")
+
+    # ---- 12  robots.txt and llms.txt ----------------------------------------
+    robots = DIST / "robots.txt"
+    if not robots.exists():
+        fail("dist/robots.txt is missing")
+    else:
+        robot_text = robots.read_text(encoding="utf-8")
+        if not re.search(r"(?m)^Allow: /\s*$", robot_text):
+            fail("robots.txt does not allow the whole site for User-agent: *")
+        if re.search(r"(?m)^Disallow: /\s*$", robot_text):
+            fail("robots.txt disallows the whole site")
+        if "Sitemap: https://eftsolution.com/sitemap.xml" not in robot_text:
+            fail("robots.txt is missing the sitemap URL")
+        if "llms.txt" not in robot_text:
+            fail("robots.txt does not point assistants at llms.txt")
+    llms = DIST / "llms.txt"
+    if not llms.exists():
+        fail("dist/llms.txt is missing")
+    else:
+        llms_text = llms.read_text(encoding="utf-8")
+        if "Bonnie Collins" not in llms_text or "https://eftsolution.com/about/" not in llms_text:
+            fail("llms.txt does not identify Bonnie Collins and the About page")
+        for banned in ("—", "Blueprint Academy", "Digital Grace", "second act", "recording"):
+            if banned.lower() in llms_text.lower():
+                fail(f"llms.txt contains {banned!r}")
+        if re.search(r"\bsmall\b", llms_text, re.I) and "small business" not in llms_text.lower():
+            fail("llms.txt uses the word 'small' outside 'small business'")
 
     # ---- report -------------------------------------------------------------
     for w in warnings:
