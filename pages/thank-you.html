@@ -1,8 +1,27 @@
 <main id="content" class="bg-paper">
-  <div class="container py-32">
+  <!-- General thank-you. Shown unless the visitor arrives from the booking calendar. -->
+  <div id="thanks-general" class="container py-32">
     <p class="eyebrow">EFT solution</p>
     <h1 class="font-display mt-6 max-w-2xl text-6xl leading-[0.9] text-ink">Thank you for connecting.</h1>
     <p class="mt-6 max-w-xl text-base leading-8 text-ink/70">Your next step has been received. You can return to the site whenever you&#8217;re ready.</p>
     <a href="/" class="editorial-link mt-8 inline-flex text-sm">Return home</a>
   </div>
+  <!-- Booking thank-you. The GoHighLevel "Free Consultation" calendar redirects to
+       /thank-you/?booked=consultation, and Tag Manager counts bookings on that same
+       address. Change all three together or the count stops. -->
+  <div id="thanks-booked" class="container py-32" hidden>
+    <p class="eyebrow">EFT solution</p>
+    <h1 class="font-display mt-6 max-w-2xl text-6xl leading-[0.9] text-ink">Your consultation is booked.</h1>
+    <p class="mt-6 max-w-xl text-base leading-8 text-ink/70">I look forward to speaking with you.</p>
+    <p class="mt-6 max-w-xl text-base leading-8 text-ink/70">Your confirmation is on its way by email. We&#8217;ll have 60 minutes together on Zoom, and the link will come to you by email before we speak. You don&#8217;t need to prepare anything.</p>
+    <p class="mt-6 max-w-xl text-base leading-8 text-ink/70">If something comes up, please write to me at <a href="mailto:info@eftsolution.com" class="editorial-link">info@eftsolution.com</a>.</p>
+    <p class="mt-6 max-w-xl text-base leading-8 text-ink/70">Kind regards,<br>Bonnie</p>
+    <a href="/" class="editorial-link mt-8 inline-flex text-sm">Return home</a>
+  </div>
+  <script>
+    if (new URLSearchParams(location.search).get("booked") === "consultation") {
+      document.getElementById("thanks-general").hidden = true;
+      document.getElementById("thanks-booked").hidden = false;
+    }
+  </script>
 </main>
