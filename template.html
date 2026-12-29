@@ -16,12 +16,15 @@
     <meta property="og:description" content="{{DESC}}" />
     <meta property="og:url" content="https://eftsolution.com{{PATH}}" />
     <meta property="og:image" content="https://eftsolution.com/assets/{{OGIMAGE}}" />
+    <meta property="og:image:width" content="{{OGWIDTH}}" />
+    <meta property="og:image:height" content="{{OGHEIGHT}}" />
     <meta property="og:image:alt" content="{{OGIMAGEALT}}" />
     <meta property="og:locale" content="en_IE" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="{{TITLE}}" />
     <meta name="twitter:description" content="{{DESC}}" />
     <meta name="twitter:image" content="https://eftsolution.com/assets/{{OGIMAGE}}" />
+    <meta name="twitter:image:alt" content="{{OGIMAGEALT}}" />
 
     <link rel="icon" type="image/png" href="{{FAVICON}}" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
@@ -49,10 +52,32 @@
       "@type": "Person",
       "@id": "https://eftsolution.com/#bonnie",
       "name": "Bonnie Collins",
-      "alternateName": "Bonnie Collins",
       "jobTitle": "EFT and Energy Healing Practitioner",
+      "description": "An EFT and energy-healing practitioner with more than 20 years of experience supporting meaningful change.",
       "url": "https://eftsolution.com/about/",
-      "worksFor": {"@id": "https://eftsolution.com/#organization"}
+      "image": "https://eftsolution.com/assets/bonnie-portrait.jpg",
+      "worksFor": {"@id": "https://eftsolution.com/#organization"},
+      "knowsAbout": [
+        "EFT",
+        "NLP",
+        "Quantum Touch",
+        "channeled healing",
+        "remote healing",
+        "energy psychology",
+        "life coaching",
+        "modern stress management"
+      ],
+      "hasCredential": [
+        {"@type": "EducationalOccupationalCredential", "name": "Master Practitioner in EFT"},
+        {"@type": "EducationalOccupationalCredential", "name": "Master Practitioner in NLP"},
+        {"@type": "EducationalOccupationalCredential", "name": "Channeled Healer & Energy Healing Specialist"},
+        {"@type": "EducationalOccupationalCredential", "name": "Quantum Touch Practitioner"},
+        {"@type": "EducationalOccupationalCredential", "name": "Master Life Coach"}
+      ],
+      "memberOf": [
+        {"@type": "Organization", "name": "Energy Medicine Professional Association"},
+        {"@type": "Organization", "name": "Association of Comprehensive Energy Psychology"}
+      ]
     },
     {
       "@type": "WebSite",
@@ -61,6 +86,18 @@
       "name": "EFT solution",
       "publisher": {"@id": "https://eftsolution.com/#organization"},
       "inLanguage": "en"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://eftsolution.com/#practice",
+      "name": "EFT solution",
+      "description": "All sessions are conducted remotely over Zoom.",
+      "serviceType": ["EFT", "NLP", "Quantum Touch", "channeled healing", "coaching"],
+      "url": "https://eftsolution.com/services/",
+      "provider": [
+        {"@id": "https://eftsolution.com/#organization"},
+        {"@id": "https://eftsolution.com/#bonnie"}
+      ]
     }
   ]
 }

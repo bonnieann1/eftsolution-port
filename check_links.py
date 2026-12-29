@@ -16,12 +16,22 @@ Checks, in order:
   6  leftover Manus references — manus-storage, manus.space, VITE_ env vars
   7  the GTM placeholder, which must be swapped before launch
   8  sitemap entries that do not resolve to a built page, and vice versa
+  9  redirect rules that loop or shadow a real page
+ 10  GoHighLevel embeds that would be hidden or lazy-loaded
+ 11  a title, description or canonical that is missing, repeated or shared
+ 12  headings that skip a level
+ 13  images with no alt attribute (alt="" is fine for decoration)
+ 14  JSON-LD that does not parse, holds HTML entities, or claims a credential or
+     membership that is not on the About page
+ 15  llms.txt missing, unlinked from robots.txt, pointing nowhere, or stating a price
 
 Check 5 is the guard on the frozen stylesheet. shared.css is compiled from src.css
 by Tailwind and committed, so a class added to a page by hand would otherwise have
 no CSS and fail silently in the browser. See README.md — "The stylesheet".
 """
 
+import html as htmllib
+import json
 import pathlib
 import re
 import sys
@@ -237,6 +247,86 @@ def main() -> int:
                 fail(f"{url} lazy-loads the GHL embed "
                      f"{name.group(1) if name else '(unnamed)'} — a booking or "
                      f"lead form must not depend on a viewport heuristic")
+
+    # ---- 11  one title, description and canonical per page, none shared ----
+    descriptions: dict[str, list[str]] = {}
+    for url, html in docs.items():
+        head = html.split("</head>", 1)[0]
+        found = {
+            "<title>": re.findall(r"<title>(.*?)</title>", head, re.S),
+            "meta description": re.findall(r'<meta name="description" content="([^"]*)"', head),
+            "canonical": re.findall(r'<link rel="canonical" href="([^"]*)"', head),
+        }
+        for what, values in found.items():
+            if not any(v.strip() for v in values):
+                fail(f"{url}  has no {what}")
+            elif len(values) > 1:
+                fail(f"{url}  has {len(values)} {what} tags, expected one")
+        for d in found["meta description"][:1]:
+            if d.strip():
+                descriptions.setdefault(d.strip(), []).append(url)
+        # each page's canonical must be its own address, so none can be shared
+        for c in found["canonical"][:1]:
+            if c.strip() and c != f"https://eftsolution.com{url}":
+                fail(f"{url}  canonical points at {c}")
+    for d, urls in descriptions.items():
+        if len(urls) > 1:
+            fail(f"duplicate meta description {d[:60]!r} on {', '.join(sorted(urls))}")
+
+    # ---- 12  heading levels --------------------------------------------------
+    for url, html in docs.items():
+        prev = 0
+        for level, text in re.findall(r"<h([1-6])\b[^>]*>(.*?)</h\1>", html, re.S):
+            if int(level) > prev + 1:
+                fail(f"{url}  heading skips from h{prev} to h{level} at "
+                     f"{re.sub(r'<[^>]+>', '', text).strip()[:50]!r}")
+            prev = int(level)
+
+    # ---- 13  images without an alt attribute --------------------------------
+    for url, html in docs.items():
+        for tag in re.findall(r"<img\b[^>]*>", html):
+            if not re.search(r"\salt=", tag):
+                src = re.search(r'src="([^"]*)"', tag)
+                fail(f"{url}  image has no alt attribute: {src.group(1) if src else tag[:80]}")
+
+    # ---- 14  structured data -------------------------------------------------
+    about = " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", docs.get("/about/", "")
+                                             .split("</head>", 1)[-1])).split())
+    for url, html in docs.items():
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        if not blocks:
+            fail(f"{url}  has no JSON-LD")
+        for block in blocks:
+            if re.search(r"&(?:quot|amp|lt|gt|#\d+);", block):
+                fail(f"{url}  JSON-LD holds HTML entities, which show as literal text")
+            try:
+                data = json.loads(block)
+            except json.JSONDecodeError as exc:
+                fail(f"{url}  JSON-LD does not parse: {exc}")
+                continue
+            for node in data.get("@graph", []):
+                for item in node.get("hasCredential", []) + node.get("memberOf", []):
+                    if item["name"] not in about:
+                        fail(f"{url}  JSON-LD claims {item['name']!r}, "
+                             "which is not on the About page")
+
+    # ---- 15  llms.txt ---------------------------------------------------------
+    # The source is checked too: a stale copy in dist/ would hide a deleted file.
+    llms = DIST / "llms.txt"
+    if not (ROOT / "llms.txt").exists() or not llms.exists():
+        fail("llms.txt is missing")
+    else:
+        text = llms.read_text(encoding="utf-8")
+        for target, frag in re.findall(r"https://eftsolution\.com(/[^\s)#]*)(?:#([\w-]+))?", text):
+            if target not in docs:
+                fail(f"llms.txt links to {target}, which was not built")
+            elif frag and f'id="{frag}"' not in docs[target]:
+                fail(f"llms.txt links to {target}#{frag}, which has no such id")
+        if re.search(r"[$€£]\s?\d", text):
+            fail("llms.txt states a price; prices live on /services/ only")
+    robots = DIST / "robots.txt"
+    if not robots.exists() or "https://eftsolution.com/llms.txt" not in robots.read_text(encoding="utf-8"):
+        fail("robots.txt does not link to llms.txt")
 
     # ---- report -------------------------------------------------------------
     for w in warnings:

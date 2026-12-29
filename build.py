@@ -20,6 +20,7 @@ Nothing here needs Node or npm. The stylesheet is pre-compiled — see README.md
 
 import base64
 import datetime
+import html
 import json
 import pathlib
 import re
@@ -284,26 +285,129 @@ def flat_name(path: str) -> str:
     return "index.html" if path == "/" else path.strip("/").replace("/", "-") + ".html"
 
 
+def json_ld(data: dict) -> str:
+    """Structured data as real JSON.
+
+    A <script> is not HTML-decoded, so escaping a quotation mark as &quot; puts
+    that literal text in front of Google. json.dumps escapes it the JSON way. "<"
+    is written as \\u003c so no text can close the script tag early.
+    """
+    body = json.dumps(data, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    return f'    <script type="application/ld+json">\n{body}\n    </script>'
+
+
 def post_schema(path: str, headline: str, desc: str, published: str, card: str) -> str:
     url = f"{SITE}{path}"
-    return (
-        '    <script type="application/ld+json">\n{\n'
-        '  "@context": "https://schema.org",\n'
-        '  "@type": "BlogPosting",\n'
-        f'  "@id": "{url}#post",\n'
-        f'  "headline": "{esc(headline)}",\n'
-        f'  "description": "{esc(desc)}",\n'
-        f'  "url": "{url}",\n'
-        f'  "mainEntityOfPage": "{url}",\n'
-        f'  "datePublished": "{published}",\n'
-        f'  "dateModified": "{published}",\n'
-        f'  "image": "{SITE}/assets/{card}",\n'
-        '  "inLanguage": "en",\n'
-        '  "author": {"@id": "https://eftsolution.com/#bonnie"},\n'
-        '  "publisher": {"@id": "https://eftsolution.com/#organization"},\n'
-        '  "isPartOf": {"@id": "https://eftsolution.com/#website"}\n'
-        "}\n    </script>"
+    return json_ld({
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "@id": f"{url}#post",
+        "headline": headline,
+        "description": desc,
+        "url": url,
+        "mainEntityOfPage": url,
+        "datePublished": published,
+        "dateModified": published,
+        "image": f"{SITE}/assets/{card}",
+        "inLanguage": "en",
+        "author": {"@id": f"{SITE}/#bonnie"},
+        "publisher": {"@id": f"{SITE}/#organization"},
+        "isPartOf": {"@id": f"{SITE}/#website"},
+    })
+
+
+def text_of(fragment: str) -> str:
+    """The words a visitor reads: tags out, entities decoded, whitespace tidied."""
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", "", fragment)).split())
+
+
+# Pages whose questions are published as an FAQPage. The questions are read from
+# the page itself, so the page stays the only place the wording lives.
+FAQ_PAGES = {"/services/", "/consultation/"}
+
+
+def faq_schema(path: str, content: str) -> str:
+    pairs = re.findall(
+        r"<details\b[^>]*>\s*<summary\b[^>]*>\s*<span>(.*?)</span>.*?</summary>"
+        r"\s*<p\b[^>]*>(.*?)</p>\s*</details>",
+        content, re.S,
     )
+    if not pairs or len(pairs) != content.count("<details"):
+        raise SystemExit(f"{path}: could not read every question for the FAQPage data")
+    return json_ld({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": f"{SITE}{path}#faq",
+        "url": f"{SITE}{path}",
+        "isPartOf": {"@id": f"{SITE}/#website"},
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": text_of(q),
+                "acceptedAnswer": {"@type": "Answer", "text": text_of(a)},
+            }
+            for q, a in pairs
+        ],
+    })
+
+
+def offers_schema(path: str, content: str) -> str:
+    """The package names, session lines and prices, read from the package cards.
+
+    No price is typed here. Change it on the page and this follows.
+    """
+    cards = re.findall(
+        r'<article id="([a-z]+)".*?<h2\b[^>]*>(.*?)</h2>'
+        r"\s*<p\b[^>]*>(\$[\d,]+)</p>\s*<p\b[^>]*>(.*?)</p>",
+        content, re.S,
+    )
+    if not cards or len(cards) != content.count("<article "):
+        raise SystemExit(f"{path}: could not read every package card for the offer catalog")
+    return json_ld({
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": f"{SITE}/#practice",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "@id": f"{SITE}{path}#packages",
+            "name": "Services & packages",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "name": text_of(name),
+                    "description": f"{text_of(sessions)}. {price}.",
+                    "url": f"{SITE}{path}#{anchor}",
+                }
+                for anchor, name, price, sessions in cards
+            ],
+        },
+    })
+
+
+def image_size(path: pathlib.Path) -> tuple[int, int]:
+    """Width and height of a PNG or JPEG, from its header.
+
+    Standard library only: Netlify installs nothing, so an image package that
+    happens to exist on a laptop would leave these tags out of the live site.
+    """
+    data = path.read_bytes()
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big")
+    if data[:2] == b"\xff\xd8":
+        i = 2
+        while i + 9 < len(data):
+            if data[i] != 0xFF:
+                break
+            marker = data[i + 1]
+            if marker == 0xFF:  # padding
+                i += 1
+                continue
+            # SOF0-SOF15 hold the size; C4, C8 and CC share the range but do not
+            if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+                return (int.from_bytes(data[i + 7:i + 9], "big"),
+                        int.from_bytes(data[i + 5:i + 7], "big"))
+            i += 2 + int.from_bytes(data[i + 2:i + 4], "big")
+    raise SystemExit(f"{path.name}: could not read the image size")
 
 
 def pretty_date(iso: str) -> str:
@@ -401,6 +505,16 @@ def build() -> int:
         # mark the current page in the nav so it isn't a self-link
         nav = header.replace(f'href="{path}"', f'href="{path}" aria-current="page"')
 
+        content = frag.read_text(encoding="utf-8")
+        head_extra = []
+        if published:
+            head_extra.append(post_schema(path, title, desc, published, card_img))
+        if path in FAQ_PAGES:
+            head_extra.append(faq_schema(path, content))
+        if path == "/services/":
+            head_extra.append(offers_schema(path, content))
+        og_width, og_height = image_size(ROOT / "assets" / card_img)
+
         out = (
             template.replace("{{CSS}}", css)
             .replace("{{SPRITE}}", sprite.strip())
@@ -409,7 +523,7 @@ def build() -> int:
             .replace("{{SCRIPT}}", script)
             .replace("{{CONSENT}}", consent)
             .replace("{{GTM_ID}}", GTM_ID)
-            .replace("{{CONTENT}}", frag.read_text(encoding="utf-8"))
+            .replace("{{CONTENT}}", content)
             .replace("{{POSTLIST}}", postlist)
             .replace("{{POSTDATE}}", pretty_date(published) if published else "")
             .replace("{{TITLE}}", esc(title))
@@ -420,10 +534,9 @@ def build() -> int:
             .replace("{{OGTYPE}}", "article" if published else "website")
             .replace("{{OGIMAGE}}", card_img)
             .replace("{{OGIMAGEALT}}", esc(card_alt))
-            .replace(
-                "{{HEAD_EXTRA}}",
-                post_schema(path, title, desc, published, card_img) if published else "",
-            )
+            .replace("{{OGWIDTH}}", str(og_width))
+            .replace("{{OGHEIGHT}}", str(og_height))
+            .replace("{{HEAD_EXTRA}}", "\n".join(head_extra))
         )
 
         name = out_name(path)
@@ -441,6 +554,7 @@ def build() -> int:
     write_redirects()
     write_headers()
     write_sitemap()
+    copy_llms()
     write_preview()
 
     for path, name, size in built:
@@ -620,10 +734,21 @@ def write_sitemap() -> None:
         "Allow: /\n"
         "Disallow: /thank-you/\n"
         "Disallow: /404/\n"
-        f"\nSitemap: {SITE}/sitemap.xml\n",
+        f"\nSitemap: {SITE}/sitemap.xml\n"
+        "\n# A plain-language summary of this site for AI assistants:\n"
+        f"# {SITE}/llms.txt\n",
         encoding="utf-8",
     )
     print(f"  sitemap   {len(rows)} URL(s) -> dist/sitemap.xml")
+
+
+def copy_llms() -> None:
+    """llms.txt is written by hand at the repo root and published at the site root."""
+    src = ROOT / "llms.txt"
+    if not src.exists():
+        raise SystemExit("llms.txt is missing from the repo root")
+    shutil.copy2(src, DIST / "llms.txt")
+    print("  llms.txt  -> dist/llms.txt")
 
 
 def write_preview() -> None:
