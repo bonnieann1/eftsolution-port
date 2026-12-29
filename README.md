@@ -50,6 +50,7 @@ template.html    page shell with {{PLACEHOLDERS}}
 pages/*.html     body content, one file per page
 build.py         assembles everything; PAGES + POSTS hold titles + meta descriptions
 check_links.py   the verifier — run it after every change
+llms.txt         plain-language summary for AI assistants; links to pages, never prices
 dist/            output — this is what Netlify publishes
 ```
 
@@ -160,7 +161,10 @@ python3 check_links.py
 ```
 
 Catches dead links, missing assets, duplicate titles, leftover build tokens, leftover Manus
-references, classes with no CSS, and sitemap entries that do not resolve to a page.
+references, classes with no CSS, and sitemap entries that do not resolve to a page. Also missing
+or repeated titles, descriptions and canonicals, skipped heading levels, images with no `alt`,
+structured data that does not parse, and a missing `llms.txt`. The full list is at the top of
+the script.
 
 Known-and-accepted snags report as warnings against their `SNAGS.md` id, so a green run means
 green. Anything reported as `FAIL` is new and should not ship.

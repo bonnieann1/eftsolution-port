@@ -38,3 +38,10 @@
 @media (min-width: 640px) {
   .post-body h2 { font-size: 2.4rem; }
 }
+
+/* The homepage "20+" badge hangs 28px past the portrait, which is wider than the
+   page margin on a phone and made the page scroll sideways. Below 640px it sits
+   inside the photo. Kept in step in src.css and shared.css. */
+@media (max-width: 639.98px) {
+  .portrait-badge { right: 0.5rem; bottom: 0.5rem; }
+}

@@ -13,7 +13,8 @@ Heading rule, which is the whole point of doing it here rather than by hand:
 Nothing is skipped, nothing is invented, and no post ever gets a second <h1>.
 
 Also stripped, because they belong to the document and not to the page: the
-"*Published: …*" byline (the real date lives in POSTS) and the trailing
+"*Published: …*" or "*by Bonnie Collins | …*" byline (the real date lives in
+SCHEDULE in build.py) and the trailing
 "*Keywords: …*" line (that is Bonnie's note to herself, not reader content).
 
 Run:  python3 convert_posts.py
@@ -117,8 +118,14 @@ def blocks(md: str):
 
 
 def is_byline(text: str) -> bool:
+    """The document's own byline, in either form it has arrived in:
+    "*Published: March 2026 | eftsolution.com*" or
+    "*by Bonnie Collins | eftsolution.com | April 2026*".
+    """
     t = text.strip("*_ ").lower()
-    return t.startswith("published") and len(t) < 90
+    if len(t) >= 90:
+        return False
+    return t.startswith("published") or t.startswith("by bonnie collins |")
 
 
 def is_keywords(text: str) -> bool:
