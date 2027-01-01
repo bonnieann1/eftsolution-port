@@ -445,6 +445,37 @@ def blog_schema(live: dict) -> str:
     })
 
 
+def related_posts(path: str, live: dict, count: int = 3) -> str:
+    """Links to other published posts: same category first, then the next ones along.
+
+    Reading on from each post in turn, rather than always offering the newest,
+    gives every post links from other posts.
+    """
+    order = sorted(live, key=lambda p: (live[p][3], p))
+    at = order.index(path)
+    others = order[at + 1:] + order[:at]
+    mine = category_of(live[path][0])
+    others.sort(key=lambda p: category_of(live[p][0]) != mine)  # stable
+    # two from the same category, the rest from elsewhere, so no group is an island
+    same = [p for p in others if category_of(live[p][0]) == mine][:count - 1]
+    picks = same + [p for p in others if category_of(live[p][0]) != mine]
+
+    def link_text(p: str) -> str:
+        """The short search title where there is one; long titles wrap badly on a phone."""
+        return SEARCH_META.get(slug_of(p), (live[p][1], ""))[0]
+
+    items = "\n".join(
+        f'          <li><a href="{p}" class="editorial-link">{esc(link_text(p))}</a></li>'
+        for p in picks[:count]
+    )
+    return (
+        '      <nav aria-label="Related articles" class="mt-12 border-t border-ink/15 pt-8">\n'
+        '        <p class="eyebrow">Related articles</p>\n'
+        f'        <ul class="mt-4 text-lg leading-9">\n{items}\n        </ul>\n'
+        "      </nav>\n"
+    )
+
+
 def post_schema(path: str, headline: str, desc: str, published: str, card: str,
                 section: str) -> str:
     url = f"{SITE}{path}"
@@ -664,6 +695,10 @@ def build() -> int:
             head_extra.append(
                 post_schema(path, heading, desc, published, card_img, category_of(src)))
             head_extra.append(breadcrumb_schema(path, heading))
+            end = "    </div>\n  </article>"
+            if content.count(end) != 1:
+                raise SystemExit(f"{src}: could not find where the article ends")
+            content = content.replace(end, related_posts(path, live_posts) + end)
         if path == "/blog/":
             head_extra.append(blog_schema(live_posts))
         if path in FAQ_PAGES:
