@@ -1,4 +1,4 @@
-# The Cortisol Connection: How Energy Healing Resets Your Nervous System
+# Cortisol, EFT and Distance Healing: A Look at the Research
 
 *Published: March 2026 | eftsolution.com | Category: Healing & Energy*
 
@@ -56,7 +56,7 @@ When we speak about distance energy healing, we are speaking — at minimum — 
 
   
 
-## Quantum Non-Locality: Why Distance Is Not the Barrier You Assume
+## Quantum Non-Locality: What It Does and Does Not Tell Us
 
 Quantum physics introduced a concept that continues to disturb the comfortable boundary between the observer and the observed: non-locality. In 1964, physicist John Bell demonstrated mathematically that particles which have interacted remain connected regardless of the distance between them — a phenomenon known as quantum entanglement. This is not speculative. It is empirically established, replicated under rigorous experimental conditions, and is now the foundation of emerging quantum communication technologies.
 
@@ -88,7 +88,7 @@ This is why, in any energy practice of genuine quality, the practitioner's ongoi
 
   
 
-## Why Sceptics Often Report the Most Significant Shifts
+## If You Are Skeptical, You Are Welcome Here
 
 Here is something worth saying plainly: the scepticism you may bring to this topic is not a barrier. In over 20 years of practice, some of the most significant and lasting shifts have occurred in people who arrived carrying genuine doubt about the entire enterprise.
 
@@ -120,7 +120,7 @@ People come to this work with a wide range of concerns: performance anxiety that
 
   
 
-## What You Can Expect: Honest Outcomes from Distance Healing
+## What You Can Expect
 
 The most consistent changes clients describe after a course of distance EFT work are not the dramatic transformations they might have anticipated. They are, in many ways, more interesting.
 

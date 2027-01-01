@@ -275,6 +275,17 @@ _unknown = [s for s in SEARCH_META if f"/blog/{s}/" not in POSTS]
 if _unknown:
     sys.exit(f"SEARCH_META names posts that do not exist: {', '.join(_unknown)}")
 
+# Posts edited since they were published. slug -> date of the last real edit. It
+# feeds dateModified and the sitemap's lastmod. Add a row only when the post itself
+# changes; search engines stop trusting a date that moves on its own.
+UPDATED = {
+    "why-anxiety-returns-after-therapy": "2027-01-01",
+    "cortisol-connection-distance-healing": "2027-01-01",
+    "beyond-talk-therapy-somatic-trauma": "2027-01-01",
+    "revenue-ceiling-business-blocks": "2027-01-01",
+    "migraines-ibs-chronic-pain": "2027-01-01",
+}
+
 # The site-wide card, used by every page that has no card of its own
 DEFAULT_CARD = ("share-card.jpg", "EFT solution — release what’s holding you back.")
 
@@ -380,7 +391,62 @@ def json_ld(data: dict) -> str:
     return f'    <script type="application/ld+json">\n{body}\n    </script>'
 
 
-def post_schema(path: str, headline: str, desc: str, published: str, card: str) -> str:
+def slug_of(path: str) -> str:
+    return path.strip("/").split("/")[-1]
+
+
+def modified(path: str, published: str) -> str:
+    return max(published, UPDATED.get(slug_of(path), published))
+
+
+def category_of(src: str) -> str:
+    """The eyebrow above a post's title, read from the page itself."""
+    frag = (ROOT / "pages" / src).read_text(encoding="utf-8")
+    m = re.search(r'<p class="eyebrow mt-16">(.*?)</p>', frag, re.S)
+    return text_of(m.group(1)) if m else ""
+
+
+def breadcrumb_schema(path: str, heading: str) -> str:
+    trail = [("Home", "/"), ("The Journal", "/blog/"), (heading, path)]
+    return json_ld({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": f"{SITE}{path}#breadcrumb",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": name, "item": f"{SITE}{p}"}
+            for i, (name, p) in enumerate(trail, 1)
+        ],
+    })
+
+
+def blog_schema(live: dict) -> str:
+    """The journal index as a Blog, newest first, from whatever is published."""
+    rows = sorted(live.items(), key=lambda kv: kv[1][3], reverse=True)
+    return json_ld({
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "@id": f"{SITE}/blog/#blog",
+        "name": "The Journal",
+        "url": f"{SITE}/blog/",
+        "inLanguage": "en",
+        "publisher": {"@id": f"{SITE}/#organization"},
+        "isPartOf": {"@id": f"{SITE}/#website"},
+        "blogPost": [
+            {
+                "@type": "BlogPosting",
+                "@id": f"{SITE}{p}#post",
+                "headline": title,
+                "url": f"{SITE}{p}",
+                "datePublished": pub,
+                "author": {"@id": f"{SITE}/#bonnie"},
+            }
+            for p, (_src, title, _desc, pub, _card) in rows
+        ],
+    })
+
+
+def post_schema(path: str, headline: str, desc: str, published: str, card: str,
+                section: str) -> str:
     url = f"{SITE}{path}"
     return json_ld({
         "@context": "https://schema.org",
@@ -391,7 +457,8 @@ def post_schema(path: str, headline: str, desc: str, published: str, card: str) 
         "url": url,
         "mainEntityOfPage": url,
         "datePublished": published,
-        "dateModified": published,
+        "dateModified": modified(path, published),
+        "articleSection": section,
         "image": f"{SITE}/assets/{card}",
         "inLanguage": "en",
         "author": {"@id": f"{SITE}/#bonnie"},
@@ -594,7 +661,11 @@ def build() -> int:
         if published:
             heading = title
             title, desc = SEARCH_META.get(path.split("/")[2], (title, desc))
-            head_extra.append(post_schema(path, heading, desc, published, card_img))
+            head_extra.append(
+                post_schema(path, heading, desc, published, card_img, category_of(src)))
+            head_extra.append(breadcrumb_schema(path, heading))
+        if path == "/blog/":
+            head_extra.append(blog_schema(live_posts))
         if path in FAQ_PAGES:
             head_extra.append(faq_schema(path, content))
         if path == "/services/":
@@ -640,7 +711,7 @@ def build() -> int:
     write_redirects()
     write_headers()
     write_sitemap()
-    copy_llms()
+    write_llms(live_posts)
     write_preview()
 
     for path, name, size in built:
@@ -802,7 +873,7 @@ def write_sitemap() -> None:
         rows.append(
             "  <url>\n"
             f"    <loc>{SITE}{p}</loc>\n"
-            f"    <lastmod>{meta[3]}</lastmod>\n"
+            f"    <lastmod>{modified(p, meta[3])}</lastmod>\n"
             "    <changefreq>yearly</changefreq>\n"
             "    <priority>0.7</priority>\n"
             "  </url>"
@@ -828,13 +899,24 @@ def write_sitemap() -> None:
     print(f"  sitemap   {len(rows)} URL(s) -> dist/sitemap.xml")
 
 
-def copy_llms() -> None:
-    """llms.txt is written by hand at the repo root and published at the site root."""
+def write_llms(live: dict) -> None:
+    """llms.txt is written by hand at the repo root. The list of published essays is
+    added under the Journal line, so it never names a post before it is live."""
     src = ROOT / "llms.txt"
     if not src.exists():
         raise SystemExit("llms.txt is missing from the repo root")
-    shutil.copy2(src, DIST / "llms.txt")
-    print("  llms.txt  -> dist/llms.txt")
+    lines = src.read_text(encoding="utf-8").split("\n")
+    at = [i for i, l in enumerate(lines) if l.startswith("- [The Journal](")]
+    if len(at) != 1:
+        raise SystemExit("llms.txt: could not find the Journal line")
+    rows = sorted(live.items(), key=lambda kv: kv[1][3], reverse=True)
+    essays = []
+    for p, (_src, title, desc, _pub, _card) in rows:
+        title, desc = SEARCH_META.get(slug_of(p), (title, desc))
+        essays.append(f"  - [{title}]({SITE}{p}): {desc}")
+    lines[at[0] + 1:at[0] + 1] = essays
+    (DIST / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
+    print(f"  llms.txt  {len(essays)} essay(s) -> dist/llms.txt")
 
 
 def write_preview() -> None:
