@@ -1,4 +1,4 @@
-# The Revenue Ceiling No Strategy Can Break: How Entrepreneurs Remove Business Blocks Through Energy Work
+# The Revenue Ceiling: 5 Business Blocks Beyond Strategy
 
 *Published February 2026 | bonnieann.com / eftsolution.com*
 
@@ -128,7 +128,7 @@ In every case, the breakthrough came not from a new strategy but from clearing w
 
   
 
-## The Integration: What Strategy Looks Like After the Block Is Gone
+## Strategy and Inner Work Together
 
 The most powerful application of this work is not as a standalone healing experience — it is as the foundation beneath strategic execution. When the internal blocks are cleared, the external systems have something to work with that they did not have before.
 

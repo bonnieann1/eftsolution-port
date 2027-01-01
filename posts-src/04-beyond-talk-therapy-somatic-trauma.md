@@ -1,4 +1,4 @@
-# Beyond Talk Therapy: How Somatic Energy Work Releases Trauma the Mind Cannot Reach
+# When Insight Isn't Enough: Understanding How Trauma Stays
 
 *by Bonnie Collins | eftsolution.com | April 2026*
 
@@ -44,7 +44,7 @@ What does reach it is somatic intervention. Specifically, the combination of bod
 
   
 
-## Why Talk Therapy Has Limits — And Why That Is Not Its Failure
+## What Talk Therapy Offers, and What the Body Holds
 
 There is a reason that highly capable, intelligent people sometimes carry the heaviest unresolved patterns. Intelligence is extraordinarily good at building structures around difficult experiences — narratives that make sense of things, coping strategies that route around the wound rather than through it, ways of operating that are genuinely effective in the short term.
 
@@ -66,7 +66,7 @@ This is not a critique of therapy. It is a description of the different layers o
 
   
 
-## How Somatic Energy Work Reaches What Other Approaches Miss
+## What Tapping Involves
 
 EFT works through a mechanism that is both simple and clinically significant: it combines cognitive awareness of a specific charged material with physical stimulation of acupressure points on the body. The effect is a direct calming signal to the amygdala — the brain's threat-detection centre — while the specific memory, belief, or sensation is held consciously present.
 

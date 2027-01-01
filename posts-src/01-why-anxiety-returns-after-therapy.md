@@ -22,7 +22,7 @@ EFT — Emotional Freedom Techniques — works directly with that charge. And th
 
   
 
-## Why Therapy Alone Often Cannot Reach the Root
+## Why Understanding a Pattern May Not Quiet It
 
 To understand this gap, it helps to understand what anxiety actually is at a physiological level. When the brain perceives a threat — real or imagined — it activates the amygdala, the brain's alarm centre, triggering a cascade of stress hormones: cortisol, adrenaline, norepinephrine. The body moves into fight, flight, or freeze. Heart rate increases. Muscles tighten. And the prefrontal cortex — the very part you are trying to engage in therapy — goes significantly offline.
 
@@ -40,7 +40,7 @@ Because understanding is not the same as resolution. And resolution, at the leve
 
   
 
-## What EFT Is — And Why It Reaches What Therapy Cannot
+## What EFT Is
 
 EFT, often called "tapping," is a somatic technique that combines gentle fingertip tapping on specific acupressure points on the body with focused awareness on a specific emotional issue. It was developed by Gary Craig in the 1990s, building on the earlier work of psychologist Roger Callahan, and has since accumulated a meaningful body of peer-reviewed research.
 
@@ -58,7 +58,7 @@ The distinction worth understanding: therapy changes the story. EFT changes the 
 
   
 
-## How EFT Works: The Nervous System Mechanism
+## The Idea Behind Tapping
 
 When the body perceived threat in the original experience — whether that was a frightening event, a chronic atmosphere of criticism or uncertainty, or a moment where you felt fundamentally unsafe — it encoded that response in the amygdala and the broader limbic system. That encoding does not care about the passage of time. It does not update automatically when life gets better. It remains in place until it is specifically addressed.
 
@@ -132,7 +132,7 @@ What consistent self-practice can offer: a nervous system that recovers more qui
 
   
 
-## How and When to Use EFT for Anxiety Relief
+## When to Tap
 
 EFT works both in the moment — when anxiety is actively present — and as a preventative practice used to address underlying patterns before they surface as acute episodes.
 

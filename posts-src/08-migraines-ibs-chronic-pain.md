@@ -1,4 +1,4 @@
-# Migraines, IBS, and Chronic Pain: How Energy Healing Addresses Root Cause — Not Just Symptoms
+# Migraines, IBS and Chronic Pain: The Stress Connection
 
 *Published: July 2026 | eftsolution.com*
 
@@ -22,7 +22,7 @@ Energy healing, and EFT in particular, offers a direct intervention at the nervo
 
   
 
-## The Nervous System as the Missing Variable
+## How Stress and Symptoms Connect
 
 In 1995, neuroscientist Candace Pert published research demonstrating that the body's immune system, endocrine system, and nervous system are not separate entities but a single integrated network — what she called the psychosomatic network — in which emotions are not merely psychological events but physiological ones, carried by molecules throughout the body. Her work, and the decades of research that followed it, fundamentally changed how biologically informed practitioners understand chronic illness.
 
@@ -62,7 +62,7 @@ For IBS, the gut-brain axis is the operative mechanism. The enteric nervous syst
 
   
 
-## Why the Symptom Is Not Always the Target
+## What We Would Work On
 
 This is perhaps the most counterintuitive aspect of this work for people who come from a medical framework: we often do not work on the symptom directly.
 
