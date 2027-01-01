@@ -20,6 +20,7 @@ Nothing here needs Node or npm. The stylesheet is pre-compiled — see README.md
 
 import base64
 import datetime
+import hashlib
 import html
 import json
 import pathlib
@@ -636,6 +637,50 @@ def render_post_list(live: dict) -> str:
     return "\n".join(out)
 
 
+# How wide each photo is shown, so the browser can pick the smallest copy that stays
+# sharp. Measured in the browser at 390, 768, 1024, 1440 and 1920 wide. A photo with no
+# row here is a full-width journal cover. The phone hero is cropped to a tall box, so it
+# needs more width than the screen has.
+PHOTO_SIZES = {
+    "logo.png": "44px",
+    "hero-water-ripple.jpg": "(min-width:1280px) 735px, (min-width:1024px) 46vw, (min-width:768px) 92vw, 700px",
+    "bonnie-portrait.jpg": "(min-width:640px) 662px, 352px",
+    "botanical-still-life.jpg": "(min-width:1280px) 720px, (min-width:1024px) 46vw, 88vw",
+    "orbit-art.jpg": "(min-width:640px) 662px, 88vw",
+    "journal-why-smart-people-stuck-cover.jpg": "(min-width:1024px) 611px, (min-width:640px) 61vw, 92vw",
+    "journal-why-smart-people-stuck-body.jpg": "(min-width:1024px) 293px, (min-width:640px) 30vw, 92vw",
+    "journal-why-smart-people-stuck-reflection.jpg": "(min-width:1024px) 293px, (min-width:640px) 30vw, 92vw",
+}
+COVER_SIZES = "(min-width:1024px) 928px, 92vw"
+
+
+def load_photos() -> dict:
+    """photos.json, minus any photo changed since make_photos.py last ran."""
+    out = {}
+    reg = ROOT / "photos.json"
+    for name, meta in (json.loads(reg.read_text(encoding="utf-8")) if reg.exists() else {}).items():
+        src = ROOT / "assets" / name
+        if src.exists() and hashlib.sha256(src.read_bytes()).hexdigest() == meta["sha256"]:
+            out[name] = meta["widths"]
+    return out
+
+
+def small_photos(page: str, photos: dict) -> str:
+    """Offer each <img> in the smaller WebP copies. The <img> itself is unchanged, and
+    the two display styles keep the wrapper and its <source> out of the layout."""
+    def wrap(m) -> str:
+        name = m.group(1)
+        if name not in photos:
+            print(f"    WARNING: no small copies of assets/{name}, run make_photos.py")
+            return m.group(0)
+        stem = name.rsplit(".", 1)[0]
+        srcset = ", ".join(f"/assets/{stem}-{w}.webp {w}w" for w in photos[name])
+        sizes = PHOTO_SIZES.get(name, COVER_SIZES)
+        return (f'<picture style="display:contents"><source style="display:none" type="image/webp" srcset="{srcset}" '
+                f'sizes="{sizes}" />{m.group(0)}</picture>')
+    return re.sub(r'<img [^>]*?src="/assets/([^"]+)"[^>]*>', wrap, page)
+
+
 def build() -> int:
     template = (ROOT / "template.html").read_text(encoding="utf-8")
     css = (ROOT / "shared.css").read_text(encoding="utf-8")
@@ -651,6 +696,7 @@ def build() -> int:
     year = str(datetime.date.today().year)
     footer = footer.replace("{{YEAR}}", year)
 
+    photos = load_photos()
     DIST.mkdir(exist_ok=True)
     built, missing = [], []
 
@@ -699,6 +745,8 @@ def build() -> int:
             if content.count(end) != 1:
                 raise SystemExit(f"{src}: could not find where the article ends")
             content = content.replace(end, related_posts(path, live_posts) + end)
+            # the cover is the largest thing on screen, so ask for it first
+            content = content.replace('<img src="/assets/', '<img fetchpriority="high" src="/assets/', 1)
         if path == "/blog/":
             head_extra.append(blog_schema(live_posts))
         if path in FAQ_PAGES:
@@ -731,6 +779,7 @@ def build() -> int:
             .replace("{{HEAD_EXTRA}}", "\n".join(head_extra))
         )
 
+        out = small_photos(out, photos)
         name = out_name(path)
         (DIST / name).parent.mkdir(parents=True, exist_ok=True)
         (DIST / name).write_text(out, encoding="utf-8")
@@ -981,6 +1030,7 @@ def write_preview() -> None:
             html = html.replace(f'href="{p}"', f'href="{target}"')
         html = html.replace('href="/assets/', 'href="../assets/')
         html = html.replace('src="/assets/', 'src="../assets/')
+        html = re.sub(r'srcset="[^"]*"', lambda m: m.group(0).replace("/assets/", "../assets/"), html)
         html = html.replace('url("/assets/', 'url("../assets/')
         html = html.replace(
             "<body>",

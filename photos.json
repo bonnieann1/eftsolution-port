@@ -1,0 +1,308 @@
+{
+ "bonnie-portrait.jpg": {
+  "sha256": "31efdb1c38bb16f7be808ba41c59f617fa045345adef8c891eb47dc27aaf0f42",
+  "widths": [
+   480,
+   720,
+   900
+  ]
+ },
+ "botanical-still-life.jpg": {
+  "sha256": "4fdffa8b12687d259f687aff0f8a119f267012c85151289a6cde7b6dc08034e9",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "hero-water-ripple.jpg": {
+  "sha256": "725566edf8ad2fe4258911b09df9daf50d38e02b323f0a1cfd09157f21ed82b5",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "journal-beyond-talk-therapy-somatic-trauma-cover.jpg": {
+  "sha256": "e67d0876d16907a5d84d88efbda97a6a37ffec8419ec3370bd4bcc28a0a027b2",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-cortisol-connection-distance-healing-cover.jpg": {
+  "sha256": "7ace5613e89bbaeadc90f4a3d5032c35832f9c14fc8714904ddb164511f33fb3",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-fear-of-being-found-out-cover.jpg": {
+  "sha256": "503db2f10302b893a66964dca763f364daddd29adc0193a5c4b50f7a0aee2de4",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-grief-that-does-not-follow-the-timeline-cover.jpg": {
+  "sha256": "92cf7a2607a1db7dea0d4397e9fa2e69c1ccdb04c187fbcd11cab019af68c783",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-how-to-choose-an-energy-healer-cover.jpg": {
+  "sha256": "b9379adc6c3f3dc775c600663249103a8ee5e0a588d3b39eb9be749414ccb733",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-insomnia-and-the-nervous-system-cover.jpg": {
+  "sha256": "3499d2615d4baf69c7e8598f3191b81d6a78f802b22f12e9bdf918fabc9e6323",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-migraines-ibs-chronic-pain-cover.jpg": {
+  "sha256": "cb5559c3630c700698c00c9cc5e452ed20d8e31bd27e2d57709a7f88d1cc9eb1",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-nlp-eft-energy-healing-difference-cover.jpg": {
+  "sha256": "91e85fbf9612b8f982550c10d7642130f4e4de8f259e9564f0df6f84d2bb1b9f",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-quantum-entanglement-distance-healing-cover.jpg": {
+  "sha256": "b602d5366c2a40a8a6162a6e6436268f47c601b84e0eb9358a141862848319ce",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-receiving-without-guilt-cover.jpg": {
+  "sha256": "94068a22434c30b56b2ece5384b3528b0b921fd56d080387f4f46e2d27d15f30",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-relationship-healing-without-couples-therapy-cover.jpg": {
+  "sha256": "76c0b8e26c94a8032b775a0510ec337e605881d2989d20f13c565683aead242e",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-revenue-ceiling-business-blocks-cover.jpg": {
+  "sha256": "4a4ea00d0e5c7fcded280d45202ba7555aa2c0798ee9a1b4101e3e5ceae7c462",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-seekers-dilemma-successful-professionals-cover.jpg": {
+  "sha256": "7cb4b10a70c2ff43f3cf59f975e9fa177e841b094788b1f90beaf89e958307ed",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-the-inner-critic-and-how-a-pattern-is-built-cover.jpg": {
+  "sha256": "f911e9c891aef5b6e12cceab7532f6d44d85e6dadc45048cbce9f1755713bdd0",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-what-a-remote-session-is-like-cover.jpg": {
+  "sha256": "e5e17c46fb022bb4fa00c9aad410c816a0648fe8f85edf232000e2c0117b7cb4",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-what-happens-in-a-session-cover.jpg": {
+  "sha256": "19f3ad88d26db99fb5fd927eef53c752c08b769c6be9b3268e81dd7a08c644f0",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-what-tapping-is-a-first-explainer-cover.jpg": {
+  "sha256": "ca43b50c1c0ae37ee766ddccf6b925a18de9a9cf8eef36b27ae851c3085fccd4",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-when-nothing-feels-like-enough-cover.jpg": {
+  "sha256": "34562ddd57a8a82c72ba0afec952b021d738d5ca6ef8efb909edc0eaf0fbb3c8",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-when-results-never-match-the-effort-cover.jpg": {
+  "sha256": "e62f2b5dd92d6d78b4281fb750cab76d0817f21601d93ad91de4dad14c405c1c",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-who-you-are-when-the-work-stops-cover.jpg": {
+  "sha256": "5499a069b2a86168fa1523f7120b07cb515cea86eb69c109dc8a610e080a54f7",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-why-anxiety-returns-after-therapy-cover.jpg": {
+  "sha256": "717fad0a857bf8a5ff471137b29acbf687cf92fb611ec3ab493935072703b3c2",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-why-capable-people-wait-to-ask-for-help-cover.jpg": {
+  "sha256": "ec54637b51cee671674452ab9511b25e608e41ecd69896c49815462cf10d4ebf",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-why-eft-results-vary-cover.jpg": {
+  "sha256": "23e2dc07a036ca34bd7f2f45eaad486c7c43f75215327083d9b0207e400bbed0",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-why-smart-people-stuck-body.jpg": {
+  "sha256": "6a273e8b2ad97fccf6cbf9e39f8fc02b46c81f60b3e5c6ebfb5399f2b0dff612",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-why-smart-people-stuck-cover.jpg": {
+  "sha256": "f209ceb62242231deaf60d8b58186c47f86e19b930e7f02788aec577b92526e0",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "journal-why-smart-people-stuck-reflection.jpg": {
+  "sha256": "21438127c6d6448c231faa3448713e18ff24f4764c7d977f6a9c5c09a110a83e",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1400
+  ]
+ },
+ "logo.png": {
+  "sha256": "05623833c69dfabb20944f3ac81c8c6cefb6cad1d73143b195c8a47f7e5c1a70",
+  "widths": [
+   44,
+   88,
+   132
+  ]
+ },
+ "orbit-art.jpg": {
+  "sha256": "9091cb78d2b4a2b47af64cfc8091a496837a3737905d3508daf4bf0969e7cb98",
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ]
+ }
+}

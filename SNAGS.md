@@ -110,6 +110,11 @@ Bonnie's lead capture appears.
 **Guard.** `check_links.py` check 10 fails the build if any page appends `form_embed.js` or
 lazy-loads a GHL embed. Verified by reintroducing the lazy attribute — it is caught.
 
+**Changed 1 January 2027, for page speed.** The two homepage forms now use the browser's own
+`loading="lazy"`. They were never the fault; `form_embed.js` was, and it stays banned. Check 10
+allows lazy loading on those two forms only, and only with a fixed height and the "open it in a
+new window" link. The consultation form and the booking calendar still load straight away.
+
 **If the loader is ever reinstated** it must be paired with a timeout that forces visibility.
 
 **Still open, separate from the bug:** Bonnie has asked that the meditation embed deliver the

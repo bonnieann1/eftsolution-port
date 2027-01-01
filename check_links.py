@@ -121,6 +121,8 @@ def main() -> int:
     for url, html in docs.items():
         refs = set(re.findall(r'src="(/assets/[^"]+)"', html))
         refs |= {m for m in re.findall(r'url\("(/assets/[^"]+)"\)', html)}
+        for srcset in re.findall(r'srcset="([^"]+)"', html):
+            refs |= {part.split()[0] for part in srcset.split(",")}
         for ref in refs:
             if ref.rsplit("/", 1)[-1] not in assets:
                 fail(f"{url}  references missing asset {ref}")
@@ -237,12 +239,21 @@ def main() -> int:
     # and the booking calendar rendered as empty boxes. Nothing in the build
     # caught it, because the markup was correct. These two rules encode what
     # went wrong so it cannot come back quietly.
+    #
+    # The two homepage forms may use the browser's own loading="lazy": they sit far
+    # down the page and slowed its first load. They must keep a fixed height and the
+    # "open it in a new window" link. The consultation form and the booking calendar
+    # may never be lazy.
+    lazy_ok = {"bcAt7LBMmWIzCLk1qeuD", "dcKxAonXlcNxXnxQccHB"}
     for url, html in docs.items():
         if "appendChild" in html and "form_embed.js" in html.split("<!--")[0]:
             fail(f"{url} appends GoHighLevel's form_embed.js — it hides every "
                  f"embed until a handshake that has failed before (SNAGS S-27)")
         for tag in re.findall(r"<iframe[^>]*data-ghl-embed[^>]*>", html):
-            if 'loading="lazy"' in tag:
+            form = re.search(r'src="([^"]*)"', tag).group(1)
+            safe = (url == "/" and form.rsplit("/", 1)[-1] in lazy_ok
+                    and "min-height:" in tag and f'<a href="{form}"' in html)
+            if 'loading="lazy"' in tag and not safe:
                 name = re.search(r'data-form-name="([^"]*)"', tag)
                 fail(f"{url} lazy-loads the GHL embed "
                      f"{name.group(1) if name else '(unnamed)'} — a booking or "
