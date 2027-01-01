@@ -64,7 +64,7 @@
 
   body {
     @apply bg-background text-foreground;
-    font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+    font-family: "DM Sans","DM Sans Stand-in",ui-sans-serif, system-ui, sans-serif;
   }
 
   button:not(:disabled),
@@ -104,7 +104,7 @@
   }
 
   .font-display {
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Cormorant Garamond","Cormorant Stand-in","Cormorant Stand-in 2",Georgia, serif;
   }
 
   .text-ink { color: #19304d; }
@@ -235,7 +235,7 @@
   .legal-copy h2 {
     margin-top: 0.85rem;
     color: #19304d;
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Cormorant Garamond","Cormorant Stand-in","Cormorant Stand-in 2",Georgia, serif;
     font-size: 2.2rem;
     line-height: 0.98;
   }
@@ -294,7 +294,7 @@
    plain CSS keeps every post identical and keeps the markup semantic:
    h1 for the title, h2 for sections, h3 for sub-sections, nothing skipped. */
 .post-body h2 {
-  font-family: Cormorant Garamond, Georgia, serif;
+  font-family: "Cormorant Garamond","Cormorant Stand-in","Cormorant Stand-in 2",Georgia, serif;
   font-size: 2rem;
   line-height: 1.05;
   letter-spacing: -0.02em;
@@ -331,3 +331,11 @@
 @media (max-width: 639.98px) {
   .portrait-badge { right: 0.5rem; bottom: 0.5rem; }
 }
+
+/* Stand-ins shown for the moment before the brand fonts arrive, scaled to the same width
+   so the page does not jump when they do. Widths measured against the brand fonts, 1 Jan 2027.
+   Arrows are left out: the brand fonts have none, so they keep the font they always had. */
+@font-face{font-family:"Cormorant Stand-in";src:local("Georgia");font-weight:400 700;size-adjust:89%;ascent-override:103.8%;descent-override:32.2%;line-gap-override:0%;unicode-range:U+0-218F}
+@font-face{font-family:"Cormorant Stand-in 2";src:local("Times New Roman"),local("Liberation Serif"),local("Tinos");font-weight:400 700;size-adjust:96.7%;ascent-override:95.6%;descent-override:29.7%;line-gap-override:0%;unicode-range:U+0-218F}
+@font-face{font-family:"DM Sans Stand-in";src:local("Arial"),local("Liberation Sans"),local("Arimo");font-weight:400 500;size-adjust:102.5%;ascent-override:96.8%;descent-override:30.2%;line-gap-override:0%;unicode-range:U+0-218F}
+@font-face{font-family:"DM Sans Stand-in";src:local("Arial Bold"),local("Liberation Sans Bold"),local("Arimo Bold");font-weight:600 700;size-adjust:100.2%;ascent-override:99%;descent-override:30.9%;line-gap-override:0%;unicode-range:U+0-218F}

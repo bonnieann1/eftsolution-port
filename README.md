@@ -50,6 +50,7 @@ template.html    page shell with {{PLACEHOLDERS}}
 pages/*.html     body content, one file per page
 build.py         assembles everything; PAGES + POSTS hold titles + meta descriptions
 check_links.py   the verifier — run it after every change
+make_photos.py   smaller photo copies for phones — run it after adding or replacing a photo
 llms.txt         plain-language summary for AI assistants; links to pages, never prices
 dist/            output — this is what Netlify publishes
 ```
