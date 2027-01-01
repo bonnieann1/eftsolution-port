@@ -204,7 +204,7 @@ SEARCH_META = {
     ),
     "why-anxiety-returns-after-therapy": (
         "Why Anxiety Can Return After Therapy",
-        "You did the work in therapy and the anxiety came back. That is not failure. One way to understand why a pattern can return, and what tapping involves.",
+        "You did the work in therapy and the anxiety came back. That is not failure. One way to understand why a pattern can return even when you can explain it.",
     ),
     "cortisol-connection-distance-healing": (
         "Cortisol, EFT and Distance Healing: A Look at the Research",
@@ -216,7 +216,7 @@ SEARCH_META = {
     ),
     "beyond-talk-therapy-somatic-trauma": (
         "When Insight Isn't Enough: Understanding How Trauma Stays",
-        "Some patterns stay even after you understand them. A clear definition of trauma, what tapping involves, and who this work is for. It is not crisis support.",
+        "Some patterns stay even after you understand them. A clear definition of trauma, how the body can keep responding, and when to turn to crisis support.",
     ),
     "revenue-ceiling-business-blocks": (
         "The Revenue Ceiling: 5 Business Blocks Beyond Strategy",
