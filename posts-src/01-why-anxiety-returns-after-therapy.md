@@ -1,4 +1,4 @@
-# Why Anxiety Returns After Therapy and Where EFT Fits
+# Why Anxiety Can Return After Therapy
 
 *Published on eftsolution.com | January 2026*
 

@@ -203,8 +203,8 @@ SEARCH_META = {
         "Understanding a pattern and being free of it are two different events. Where persistent patterns live, and what can begin to move them.",
     ),
     "why-anxiety-returns-after-therapy": (
-        "Why Anxiety Returns After Therapy and Where EFT Fits",
-        "You did the work in therapy and the anxiety came back. See what talk therapy can leave untouched, how EFT tapping works, and when to see a practitioner.",
+        "Why Anxiety Can Return After Therapy",
+        "You did the work in therapy and the anxiety came back. That is not failure. One way to understand why a pattern can return, and what tapping involves.",
     ),
     "cortisol-connection-distance-healing": (
         "Cortisol, EFT and Distance Healing: A Look at the Research",
@@ -215,8 +215,8 @@ SEARCH_META = {
         "You built the career and the reputation, and something still feels missing. Why accomplished people wait the longest, and what a session asks of you.",
     ),
     "beyond-talk-therapy-somatic-trauma": (
-        "Beyond Talk Therapy: Somatic Energy Work and Trauma",
-        "Some patterns stay even after you understand them. A clear definition of trauma, where talk therapy has limits, and how EFT works with the body.",
+        "When Insight Isn't Enough: Understanding How Trauma Stays",
+        "Some patterns stay even after you understand them. A clear definition of trauma, what tapping involves, and who this work is for. It is not crisis support.",
     ),
     "revenue-ceiling-business-blocks": (
         "The Revenue Ceiling: 5 Business Blocks Beyond Strategy",
@@ -243,7 +243,7 @@ SEARCH_META = {
         "EFT works with the body's stress response. NLP works with language and inner pictures. Energy healing works with the field. Here is why I use all three.",
     ),
     "relationship-healing-without-couples-therapy": (
-        "Relationship Healing Without Couples Therapy",
+        "When Your Partner Won't Go to Couples Therapy: Your Side",
         "Your partner doesn't have to be in the room for you to begin. See which relationship patterns you can work on alone, even after a relationship has ended.",
     ),
     "how-to-choose-an-energy-healer": (
@@ -252,7 +252,7 @@ SEARCH_META = {
     ),
     "insomnia-and-the-nervous-system": (
         "Insomnia and the Nervous System: Why Trying Harder Fails",
-        "It's two in the morning and you've done everything on the list. Learn why effort can keep you awake, where cortisol comes in, and what EFT works on.",
+        "It's two in the morning and you've done everything on the list. Why effort can keep you awake, where cortisol comes in, and when to see a doctor first.",
     ),
     "fear-of-being-found-out": (
         "Imposter Syndrome: The Fear of Being Found Out",
