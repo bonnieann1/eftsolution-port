@@ -189,9 +189,93 @@ POSTS = {
     ),
 }
 
-# The site-wide card, used by every page that has no card of its own
 POSTS.update(load_generated_posts())
 
+# ------------------------------------------------- search titles and descriptions
+# What search results and shared links show for a post, where that differs from
+# the heading on the page. slug -> (title, meta description). Approved by Bonnie,
+# 1 January 2027. The page heading, the journal list and the schema headline keep
+# the post's own title. A post with no row here uses its own title and its
+# opening paragraph. Aim for 60 characters or fewer, and 120 to 155.
+SEARCH_META = {
+    "why-smart-people-stay-stuck-even-when-they-know-what-to-do": (
+        "Why Smart People Stay Stuck When They Know What to Do",
+        "Understanding a pattern and being free of it are two different events. Where persistent patterns live, and what can begin to move them.",
+    ),
+    "why-anxiety-returns-after-therapy": (
+        "Why Anxiety Can Return After Therapy",
+        "You did the work in therapy and the anxiety came back. That is not failure. One way to understand why a pattern can return even when you can explain it.",
+    ),
+    "cortisol-connection-distance-healing": (
+        "Cortisol, EFT and Distance Healing: A Look at the Research",
+        "A 2012 trial measured cortisol after one hour of in-person EFT. Here is what it found, what is still being explored, and what a remote session involves.",
+    ),
+    "seekers-dilemma-successful-professionals": (
+        "Why Successful Professionals Still Feel Empty",
+        "You built the career and the reputation, and something still feels missing. Why accomplished people wait the longest, and what a session asks of you.",
+    ),
+    "beyond-talk-therapy-somatic-trauma": (
+        "When Insight Isn't Enough: Understanding How Trauma Stays",
+        "Some patterns stay even after you understand them. A clear definition of trauma, how the body can keep responding, and when to turn to crisis support.",
+    ),
+    "revenue-ceiling-business-blocks": (
+        "The Revenue Ceiling: 5 Business Blocks Beyond Strategy",
+        "You rebuilt the funnel, refined the message and met the same ceiling again. Here are the five blocks I see most often in capable entrepreneurs.",
+    ),
+    "what-happens-in-a-session": (
+        "What Happens in a 90-Minute Energy Healing Session",
+        "We talk first. Then we tap on one specific thing, follow what surfaces, and leave time to settle. Here is a 90-minute session from start to finish.",
+    ),
+    "quantum-entanglement-distance-healing": (
+        "Quantum Entanglement and Distance Healing: An Honest Look",
+        "Quantum entanglement is real. Its link to healing is an open question. See what is established, what is contested, and what I bring to a remote session.",
+    ),
+    "migraines-ibs-chronic-pain": (
+        "Migraines, IBS and Chronic Pain: The Stress Connection",
+        "You've had the scans and seen the specialists. Learn how stress and the nervous system can shape chronic symptoms, and three patterns worth noticing.",
+    ),
+    "why-eft-results-vary": (
+        "Why EFT Results Vary, and Why the Practitioner Matters",
+        "You tried tapping and it only partly worked. Learn what self-practice does well, where it has limits, and what to ask before you choose a practitioner.",
+    ),
+    "nlp-eft-energy-healing-difference": (
+        "EFT, NLP and Energy Healing: What's the Difference?",
+        "EFT works with the body's stress response. NLP works with language and inner pictures. Energy healing works with the field. Here is why I use all three.",
+    ),
+    "relationship-healing-without-couples-therapy": (
+        "When Your Partner Won't Go to Couples Therapy: Your Side",
+        "Your partner doesn't have to be in the room for you to begin. See which relationship patterns you can work on alone, even after a relationship has ended.",
+    ),
+    "how-to-choose-an-energy-healer": (
+        "How to Choose an Energy Healer: 7 Things That Matter",
+        "Look for someone who is specific, honest about limits, and clear about when to refer you elsewhere. Seven things to check before you book with anyone.",
+    ),
+    "insomnia-and-the-nervous-system": (
+        "Insomnia and the Nervous System: Why Trying Harder Fails",
+        "It's two in the morning and you've done everything on the list. Why effort can keep you awake, where cortisol comes in, and when to see a doctor first.",
+    ),
+    "fear-of-being-found-out": (
+        "Imposter Syndrome: The Fear of Being Found Out",
+        "People trust your judgment, and you still wait to be exposed. Why proof never settles this fear, what it costs you, and how I work with it in a session.",
+    ),
+    "when-nothing-feels-like-enough": (
+        "When Nothing You Achieve Feels Like Enough",
+        "You reach the goal and the finish line moves. Find out where your sense of \"enough\" was first decided, and why the next achievement won't settle it.",
+    ),
+    "why-capable-people-wait-to-ask-for-help": (
+        "Why Capable People Wait So Long to Ask for Help",
+        "You're the one everyone else calls. Here is why asking for help feels so unfamiliar, what waiting costs, and what a first conversation looks like.",
+    ),
+    "who-you-are-when-the-work-stops": (
+        "Who Are You When the Work Stops? Identity After Retirement",
+        "Retirement can feel like loss, even when you chose it. See what tends to surface when the pace slows, and how to meet yourself without the job title.",
+    ),
+}
+_unknown = [s for s in SEARCH_META if f"/blog/{s}/" not in POSTS]
+if _unknown:
+    sys.exit(f"SEARCH_META names posts that do not exist: {', '.join(_unknown)}")
+
+# The site-wide card, used by every page that has no card of its own
 DEFAULT_CARD = ("share-card.jpg", "EFT solution — release what’s holding you back.")
 
 # Pages built but deliberately kept out of sitemap.xml
@@ -508,7 +592,9 @@ def build() -> int:
         content = frag.read_text(encoding="utf-8")
         head_extra = []
         if published:
-            head_extra.append(post_schema(path, title, desc, published, card_img))
+            heading = title
+            title, desc = SEARCH_META.get(path.split("/")[2], (title, desc))
+            head_extra.append(post_schema(path, heading, desc, published, card_img))
         if path in FAQ_PAGES:
             head_extra.append(faq_schema(path, content))
         if path == "/services/":
