@@ -231,7 +231,7 @@ SEARCH_META = {
         "Quantum entanglement is real. Its link to healing is an open question. See what is established, what is contested, and what I bring to a remote session.",
     ),
     "migraines-ibs-chronic-pain": (
-        "Migraines, IBS and Chronic Pain: Where Energy Healing Fits",
+        "Migraines, IBS and Chronic Pain: The Stress Connection",
         "You've had the scans and seen the specialists. Learn how stress and the nervous system can shape chronic symptoms, and three patterns worth noticing.",
     ),
     "why-eft-results-vary": (
